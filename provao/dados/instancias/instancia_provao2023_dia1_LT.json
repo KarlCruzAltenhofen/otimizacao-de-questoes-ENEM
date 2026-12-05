@@ -84,6 +84,26 @@
   33.78,
   41.72
  ],
+ "grupos": [
+  {
+   "texto": "T02-06",
+   "questoes": [
+    "02_ING",
+    "03_ING",
+    "04_ING",
+    "05_ING",
+    "06"
+   ]
+  },
+  {
+   "texto": "T14-16",
+   "questoes": [
+    "14",
+    "15",
+    "16"
+   ]
+  }
+ ],
  "paginas_enem": {
   "n_paginas": 11,
   "paginas": [

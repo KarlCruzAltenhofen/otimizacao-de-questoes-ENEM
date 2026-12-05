@@ -15,6 +15,8 @@ nas páginas segundo a alocação ótima do solver (dados/resultados_scip.csv), 
   reduzidas em até 1 %, o que só é permitido quando a soma real das alturas excede a página ou fica a menos de
   uma linha dela (arredondamento de w para inteiro).
 - A página 1 de cada seção no solver tem capacidade L - título e recebe o título da seção, que nunca é omitido.
+- Seções com a coluna 'pinos' preenchida (contiguidade.py) têm páginas e itens já na ordem final: os itens presos
+  ao início ou ao fim de cada página não mudam de lugar; só os demais podem ser permutados.
 
 Uso:  python scripts/monta_pdf.py enem/provas/2023_D1_CD1.pdf enem/dados/resultados_scip.csv enem/melhorias/enem2023_dia1/enem2023_dia1_otimizada.pdf
 """
@@ -37,6 +39,18 @@ def ler_alocacoes(csv_path, prova):
     return out
 
 
+def ler_pinos(csv_path, prova):
+    """{secao: {página: ids presos}} a partir da coluna 'pinos' (contiguidade.py); seções ausentes não têm ordem fixa."""
+    out = {}
+    for r in csv.DictReader(open(csv_path, encoding="utf-8-sig")):
+        nome = r["arquivo"][:-4]
+        if not nome.startswith(prova + "_") or not r.get("pinos"):
+            continue
+        out[nome[len(prova) + 1:]] = {int(part.split(": ")[0][1:]): set(part.split(": ")[1].split())
+                                      for part in r["pinos"].split("; ") if ": " in part}
+    return out
+
+
 class Montador:
     MARGEM = 3        # folga horizontal dos recortes, em pt
     # tentativas: ordem original; outras ordens (só resolvem o espaço perdido ao evitar cabeçalho órfão, alternativa
@@ -56,6 +70,7 @@ class Montador:
         self.col1_left = min(l["x0"] for l in body if l["x0"] >= self.center)
         self.by_id = {nome_var(it["id"]): it for it in pv.items}
         self.ordem = {it["id"]: k for k, it in enumerate(pv.items)}
+        self.pinos, self.pinos_livres = None, set()    # ordem fixa da página corrente (id -> posição) e itens livres
         self.escalas = []
         self.avisos = []
 
@@ -166,7 +181,7 @@ class Montador:
 
     def preparar(self, itens):
         """Separa itens de largura total (ficam no topo da página) e de coluna, na ordem original da prova."""
-        itens = sorted(itens, key=lambda it: self.ordem[it["id"]])
+        itens = sorted(itens, key=lambda it: (self.pinos if self.pinos is not None else self.ordem)[it["id"]])
         cls = [(it, self.clips(it)) for it in itens]
         itens_full = [(it, cl) for it, cl in cls if cl and cl[0]["full"]]
         itens_narrow = [(it, cl) for it, cl in cls if cl and not cl[0]["full"]]
@@ -175,11 +190,27 @@ class Montador:
                 + sum(sum(c["rect"].height for c in cl) + gap for _, cl in itens_narrow))
         return itens_full, itens_narrow, need
 
+    def _ordens(self, itens_narrow):
+        """Ordens a tentar: a dada e, se preciso, permutações; com ordem fixa (pinos), só os itens livres permutam."""
+        base = tuple(itens_narrow)
+        ordens = [base]
+        if self.pinos is None:
+            if 1 < len(base) <= 7:
+                ordens += [o for o in itertools.permutations(base) if o != base]
+            return ordens
+        livres = [k for k, (it, _) in enumerate(base) if it["id"] in self.pinos_livres]
+        if 1 < len(livres) <= 7:
+            for perm in itertools.permutations([base[k] for k in livres]):
+                o = list(base)
+                for k, it in zip(livres, perm):
+                    o[k] = it
+                if tuple(o) != base:
+                    ordens.append(tuple(o))
+        return ordens
+
     def montar_pagina(self, out, itens, banner, template, numero):
         itens_full, itens_narrow, need = self.preparar(itens)
-        ordens = [tuple(itens_narrow)]
-        if 1 < len(itens_narrow) <= 7:
-            ordens += [o for o in itertools.permutations(itens_narrow) if o != ordens[0]]
+        ordens = self._ordens(itens_narrow)
         H2, gap = 2 * self.pv.col_height, self.pv.gap_pt
         # excesso da soma real das alturas sobre a página (a folga após a última questão da página não conta)
         excesso = need + (banner["rect"].height + 3 if banner else 0) - gap - H2
@@ -210,9 +241,7 @@ class Montador:
     def fecha(self, itens, banner):
         """Testa, sem redução, se a página fecha: ordem original e, se preciso, outras ordens. Devolve (ok, reordenada)."""
         itens_full, itens_narrow, _ = self.preparar(itens)
-        ordens = [tuple(itens_narrow)]
-        if 1 < len(itens_narrow) <= 7:
-            ordens += [o for o in itertools.permutations(itens_narrow) if o != ordens[0]]
+        ordens = self._ordens(itens_narrow)
         for i, ordem in enumerate(ordens):
             ok, *_ = self.fluir(itens_full, list(ordem), banner, 1.0)
             if ok:
@@ -250,7 +279,7 @@ class Montador:
                 return
 
     # ------------------------------------------------------------ prova inteira
-    def montar(self, alocacoes, saida):
+    def montar(self, alocacoes, saida, pinos=None):
         """Monta a prova: seções cujo ótimo tem o mesmo número de páginas do ENEM são copiadas do original, página a
         página; as demais são remontadas com a alocação do solver. Capa, redação e rascunho são copiadas."""
         pv = self.pv
@@ -296,13 +325,25 @@ class Montador:
                 banner = self.banner_de(secao)
                 # a página 1 do solver tem capacidade L - título e recebe o título da seção; as demais seguem a
                 # ordem original das questões
-                p1 = [[self.by_id[i] for i in ids] for pg, ids in paginas if pg == 1]
-                outras = [[self.by_id[i] for i in ids] for pg, ids in paginas if pg != 1]
-                outras.sort(key=lambda its: min(self.ordem[it["id"]] for it in its))
-                paginas = p1 + outras
-                for k, its in enumerate(paginas):
+                fixo = (pinos or {}).get(secao)
+                if fixo is not None:   # contiguidade.py: páginas e itens já na ordem final
+                    presos = [fixo.get(pg, set()) for pg, _ in paginas]
+                    paginas = [[self.by_id[i] for i in ids] for pg, ids in paginas]
+                else:
+                    p1 = [[self.by_id[i] for i in ids] for pg, ids in paginas if pg == 1]
+                    outras = [[self.by_id[i] for i in ids] for pg, ids in paginas if pg != 1]
+                    outras.sort(key=lambda its: min(self.ordem[it["id"]] for it in its))
+                    paginas = p1 + outras
+                    presos = [None] * len(paginas)
+                for k, (its, pr) in enumerate(zip(paginas, presos)):
                     numero += 1
+                    if pr is None:
+                        self.pinos, self.pinos_livres = None, set()
+                    else:
+                        self.pinos = {it["id"]: j for j, it in enumerate(its)}
+                        self.pinos_livres = {it["id"] for it in its if nome_var(it["id"]) not in pr}
                     self.montar_pagina(out, its, banner if k == 0 else None, templates[numero % 2] - 1, numero)
+                self.pinos, self.pinos_livres = None, set()
                 resumo.append((secao, len(orig_pages), len(paginas), "remontada"))
             for pn in extras.get(secao, []):
                 copiar(pn)
@@ -316,7 +357,7 @@ def main():
     pv.ler(); pv.calibrar(); pv.extrair()
     aloc = ler_alocacoes(res_csv, pv.nome)
     m = Montador(pv)
-    resumo, n = m.montar(aloc, saida)
+    resumo, n = m.montar(aloc, saida, ler_pinos(res_csv, pv.nome))
     print(f"{saida}: {n} páginas (original {len(pv.doc)})")
     for secao, orig, novo, como in resumo:
         print(f"   {secao:<4} {orig:>2} -> {novo:>2} páginas ({como})")

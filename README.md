@@ -42,8 +42,14 @@ blocos, e por isso cada caderno é uma seção; não há lista oficial de discip
 evidência é a classificação por palavras-chave do enunciado e o relato de professores sobre a prova de 2026.
 
 **Textos compartilhados.** Um texto que serve a várias questões ("Texto para as questões 01 e 02") forma com
-elas um único item indivisível (bloco `B01-02`) quando o conjunto cabe numa página; quando não cabe, o texto fica
-como item próprio, sem restrição de adjacência (1 caso no ENEM 2025, 6 no Provão).
+elas um único item indivisível (bloco `B01-02`) quando o conjunto cabe numa página. Quando não cabe (1 caso no
+ENEM 2025, 5 no Provão), `contiguidade.py` garante, sem alterar o modelo, que nenhuma outra questão fique entre o
+texto e suas questões nem entre elas: o texto é fundido com um prefixo das questões e as restantes viram um item de
+continuação; cada ponto de corte possível é uma instância resolvida à parte; na solução, o bloco fecha uma página e
+a continuação abre a seguinte, o que é só uma escolha de ordem, já que as páginas do modelo não têm ordem. Entre as
+variantes de menor ótimo procura-se, também no pool de soluções ótimas do Gurobi, uma que admita essa ordem e feche
+no papel. Nos 4 cadernos afetados o resultado tem o mesmo número de páginas do empacotamento sem a exigência, logo
+é ótimo também com ela.
 
 ## 2. Dados: de PDF a `w_i` e `L`
 
@@ -55,7 +61,9 @@ duas colunas mais uma folga entre questões, na mesma unidade, arredondada para 
 
 O extrator tem um núcleo comum (geometria, calibração, corte em itens, medida, blocos, instâncias) e um perfil
 por prova, escolhido pelo nome do arquivo, que decide só quatro coisas: como reconhecer o cabeçalho da questão,
-se há títulos de seção, quais são as seções e como reconhecer um texto compartilhado.
+se há títulos de seção, quais são as seções e como reconhecer um texto compartilhado ("Texto para as questões
+17 e 18" no ENEM e na Fuvest; "Leia o texto para responder às questões de números 01 a 05" no Provão e, na
+Fuvest 2022, "Leia os seguintes textos ... para responder às questões de 20 a 22").
 
 | | ENEM | Fuvest 1ª fase | Provão Paulista 3ª série |
 |---|---|---|---|
@@ -64,8 +72,8 @@ se há títulos de seção, quais são as seções e como reconhecer um texto co
 | cabeçalho | "QUESTÃO NN" em negrito | só o número: "{05}" 8 pt negrito (2025–26) ou "05" 13 pt (2022–24) | "QUESTÃO NN" em caixa sombreada |
 | itens por caderno | 95 (1º dia, 1–5 em duas línguas) / 90 | 90 questões, 79 a 85 itens após blocos | 48 (dia 1) / 42 (dia 2); numeração reinicia por caderno |
 | seções | 4 (1º dia) / 2 | 1 (disciplinas misturadas) | 2 áreas contíguas por caderno |
-| textos compartilhados | 1 em cinco anos | 4 a 9 por prova | 5 a 7 no dia 1, nenhum no dia 2; 6 não cabem numa página |
-| questões fragmentadas entre páginas | 0 | 4 (2022), 13 (2023), 1, 0, 2 | 0, 0, 2, 0, 2, 0 (só blocos de texto) |
+| textos compartilhados | 1 em cinco anos | 4 a 9 por prova | 5 a 7 no dia 1, nenhum no dia 2; 5 não cabem numa página |
+| questões fragmentadas entre páginas | 0 | 5 (2022), 13 (2023), 1, 0, 2 | 0, 0, 2, 0, 2, 0 (só blocos de texto) |
 | espaço vazio no fim das páginas | 5 a 9 % | 23 % | 23 % |
 | outras peculiaridades | | marcas invisíveis "¬" no PDF de 2026 | rodapé fora da área recortada; marcas invisíveis de 6 pt nas alternativas |
 
@@ -122,7 +130,7 @@ INEP imprimiu na mesma página, custa a página de volta; por isso a prova fica 
 - **ENEM**: o INEP diagrama cada seção com folga de no máximo uma página; só 2023 (1º dia, Linguagens 13 → 12)
   e 2024 (2º dia, Matemática 16 → 15) admitem economia.
 - **Fuvest**: 1 página em 2022 e 2023 e 5, 4 e 8 em 2024–2026 no modelo. Em 2022 e 2023 a prova impressa
-  fragmentava 4 e 13 questões entre páginas; a solução ótima elimina a fragmentação e ainda usa uma página a menos.
+  fragmentava 5 e 13 questões entre páginas; a solução ótima elimina a fragmentação e ainda usa uma página a menos.
 - **Provão**: 2 a 5 páginas por caderno (de 16 a 22 impressas; 117 → 95 no total), a maior folga das três
   provas. Manter cada área em páginas próprias custa 1 página em três cadernos, em relação a um empacotamento que
   misturasse as áreas.
@@ -147,7 +155,9 @@ Para cada prova com economia (`enem/melhorias/`, `fuvest/melhorias/`, `provao/me
 mantendo numeração, cabeçalhos e rodapés; seções sem economia, capa, redação e rascunho são copiadas. Dentro da
 página as questões seguem a ordem original; uma questão que não cabe no fim da coluna esquerda é movida inteira
 para a direita quando há folga e, se não há, continua na coluna seguinte cortada entre linhas, sem cabeçalho órfão
-nem alternativa viúva; a ordem só é alterada quando essas regras não fecham a página. Nenhum recorte foi reduzido
+nem alternativa viúva; a ordem só é alterada quando essas regras não fecham a página. Nas seções com texto
+compartilhado solto, a ordem das páginas e dos itens vem de `contiguidade.py` (coluna `pinos` do CSV de resultados)
+e os itens do grupo não são permutados. Nenhum recorte foi reduzido
 em nenhuma das 14 provas remontadas. Uma página a menos nem sempre é papel a menos: o caderno do ENEM é múltiplo
 de 4 páginas, então 31 páginas ainda são 16 folhas; na Fuvest e no Provão, com cadernos de 2 em 2, as economias
 de 2 a 7 páginas correspondem a 1 a 3 folhas por caderno.
@@ -178,7 +188,9 @@ relaxação antes mesmo de ser um problema de busca.
 - A capacidade por página soma as duas colunas; uma figura que não cabe no fim de uma coluna deixa espaço vazio
   que o modelo não vê. O ótimo é um limite inferior do que uma diagramação real alcança; a busca entre soluções
   ótimas alternativas contorna isso quando existe uma diagramável, o que falhou só na Fuvest 2025 e 2026.
-- Textos compartilhados que não cabem numa página com suas questões ficam sem restrição de adjacência.
+- A contiguidade entre texto compartilhado e suas questões é garantida depois da resolução, não pelo modelo; ficou
+  provada ótima porque, nos 4 cadernos, coincidiu com o ótimo sem a exigência. Se não coincidisse, a busca entre
+  soluções ótimas alternativas não seria exaustiva.
 - `w_i` é arredondado ao inteiro mais próximo; o erro acumulado por página é de até 2 linhas, atenuado pelo
   arredondamento de `L` para baixo.
 - As cópias do Provão não são os PDFs oficiais da Vunesp, e só a versão 1 de cada caderno estava disponível.
@@ -193,6 +205,7 @@ python scripts/gera_modelo.py enem/dados/instancias enem/modelos
 python scripts/resolve_scip.py   "enem/modelos/*.mps" enem/dados/resultados_scip.csv   600
 python scripts/resolve_gurobi.py "enem/modelos/*.mps" enem/dados/resultados_gurobi.csv 600
 python scripts/verifica_solucoes.py enem/provas/2023_D1_CD1.pdf enem/dados/resultados_scip.csv 60 120 enem/modelos scip   # ou gurobi
+python scripts/contiguidade.py provao/provas/provao2024_dia1_LC_CN.pdf provao/dados/instancias provao/dados/resultados_scip.csv   # textos soltos
 python scripts/melhorias.py enem/provas enem/dados enem/modelos enem/dados/resultados_scip.csv enem/melhorias --incluir enem2024_dia1
 python scripts/gera_sintetico.py && python scripts/gera_modelo.py sintetico/dados/instancias sintetico/modelos
 python scripts/resolve_gurobi.py "sintetico/modelos/*.mps" sintetico/dados/resultados_gurobi.csv 300
@@ -206,7 +219,8 @@ Estrutura da pasta (todos os comandos são executados a partir da raiz):
 
 ```
 scripts/     extrai_linhas.py (PDF -> instâncias), gera_modelo.py (.mps), resolve_scip.py, resolve_gurobi.py,
-             verifica_solucoes.py (ótimos diagramáveis), monta_pdf.py e melhorias.py (provas remontadas),
+             verifica_solucoes.py (ótimos diagramáveis), contiguidade.py (textos compartilhados contíguos),
+             monta_pdf.py e melhorias.py (provas remontadas),
              gera_sintetico.py, solucoes_heuristicas.py (FFD e BFD), roda_heuristicas.py, compara_solvers.py,
              gera_graficos.py (figuras do README);
              cadernos.py é um experimento à parte (famílias de cadernos ótimos sem página em comum)

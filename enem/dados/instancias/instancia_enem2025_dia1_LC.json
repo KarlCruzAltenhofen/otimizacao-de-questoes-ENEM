@@ -141,6 +141,18 @@
   35.38,
   38.61
  ],
+ "grupos": [
+  {
+   "texto": "T06-10",
+   "questoes": [
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+   ]
+  }
+ ],
  "paginas_enem": {
   "n_paginas": 14,
   "paginas": [

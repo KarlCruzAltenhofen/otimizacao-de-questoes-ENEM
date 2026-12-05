@@ -49,7 +49,7 @@ def main():
                 wr = csv.DictWriter(f, fieldnames=list(rows[0].keys())); wr.writeheader(); wr.writerows(rows)
         out_pdf = os.path.join(dest, f"{prova}_otimizada.pdf")
         print(f"{prova}: {reais} páginas impressas, ótimo {otimo} -> remontando {out_pdf}")
-        r = subprocess.run([sys.executable, "monta_pdf.py", pdf_de[prova], res_csv, out_pdf], capture_output=True, text=True, encoding="utf-8", errors="replace")
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "monta_pdf.py"), pdf_de[prova], res_csv, out_pdf], capture_output=True, text=True, encoding="utf-8", errors="replace")
         print("\n".join("   " + l for l in (r.stdout + r.stderr).splitlines() if "FutureWarning" not in l and "warnings.warn" not in l))
 
 

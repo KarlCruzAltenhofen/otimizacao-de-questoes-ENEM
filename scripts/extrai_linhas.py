@@ -154,6 +154,7 @@ class Prova:
         self.center = self.W / 2
         self.pages = []
         self.avisos = []
+        self.grupos = []       # textos compartilhados que não couberam num bloco com suas questões
 
     # ------------------------------------------------------------------ leitura bruta
     def ler(self):
@@ -321,7 +322,7 @@ class Prova:
                 gelems.append({"kind": kind, "col": col, "y0": y0, "y1": y1, "x0": r[0], "x1": r[2], "obj": r})
             lelems = [{"kind": "line", "col": self.col_of(l["x0"], l["x1"]), "y0": l["y0"], "y1": l["y1"],
                        "x0": l["x0"], "x1": l["x1"], "obj": l} for l in lines]
-            if self.perfil == "provao":
+            if self.perfil in ("provao", "fuvest"):   # Fuvest 2022: "LEIA OS SEGUINTES TEXTOS ... PARA RESPONDER ÀS QUESTÕES DE 20 A 22"
                 self._marcar_instrucoes(p, lines)
 
             # banner no topo da coluna esquerda (título da área, opção de língua)
@@ -413,7 +414,7 @@ class Prova:
                 txt += " " + q["text"]
             txt = re.sub(r"-\s+", "", txt)                  # "respon- der" -> "responder"
             m = REF_QUESTOES.search(txt)
-            if m and m.start() < 120:
+            if m and m.start() < 120 and (self.perfil != "fuvest" or m.group(2)):   # na Fuvest só intervalos
                 l["ref_questoes"] = (int(m.group(1)), int(m.group(2) or m.group(1)))
 
     def _mesclar_blocos(self):
@@ -446,6 +447,8 @@ class Prova:
                                  "elems": [e for q in [it] + qs for e in q["elems"]], "primeira_linha": it["primeira_linha"]}
                         novos.append(bloco); i += 1 + len(qs); mudou = True
                         continue
+                    if ok and not any(g["texto"] == it["id"] for g in self.grupos):   # para contiguidade.py
+                        self.grupos.append({"texto": it["id"], "questoes": [q["id"] for q in qs]})
                     avisos.append(f"texto {it['id']} mantido como item separado: " +
                                   ("questões não são contíguas" if not ok else f"bloco teria {total:.0f} linhas > L={self.L}"))
                 novos.append(it); i += 1
@@ -602,6 +605,7 @@ class Prova:
                     "n": len(its), "L": self.L, "titulo_linhas": titulo_linhas, "titulo_pt": round(titulo_pt, 1),
                     "L_pagina1": self.L - titulo_linhas,
                     "ids": [it["id"] for it in its], "w": ws, "w_float": [it["linhas"] for it in its],
+                    "grupos": [g for g in self.grupos if any(it["id"] == g["texto"] for it in its)],
                     "paginas_enem": {"n_paginas": len(pags), "paginas": pags, "comeca_em_pagina_nova": nova,
                                      "itens_por_pagina": {p: [it["id"] for it in its if it["pagina_inicial"] == p] for p in pags}},
                     "calibracao": calib}

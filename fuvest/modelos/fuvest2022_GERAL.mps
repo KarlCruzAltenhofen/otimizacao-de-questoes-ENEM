@@ -1,4 +1,4 @@
-NAME          fuvest2022_GERAL_m82
+NAME          fuvest2022_GERAL_m80
 ROWS
  N  obj
  E  atrib_01
@@ -19,9 +19,7 @@ ROWS
  E  atrib_16
  E  atrib_B17_18
  E  atrib_19
- E  atrib_20
- E  atrib_21
- E  atrib_22
+ E  atrib_B20_22
  E  atrib_23
  E  atrib_24
  E  atrib_B25_26
@@ -163,8 +161,6 @@ ROWS
  L  cap_p78
  L  cap_p79
  L  cap_p80
- L  cap_p81
- L  cap_p82
 COLUMNS
     MARKER                 'MARKER'                 'INTORG'
     x_01_p1  atrib_01  1
@@ -202,13 +198,9 @@ COLUMNS
     x_B17_18_p1  atrib_B17_18  1
     x_B17_18_p1  cap_p1  55
     x_19_p1  atrib_19  1
-    x_19_p1  cap_p1  62
-    x_20_p1  atrib_20  1
-    x_20_p1  cap_p1  10
-    x_21_p1  atrib_21  1
-    x_21_p1  cap_p1  14
-    x_22_p1  atrib_22  1
-    x_22_p1  cap_p1  10
+    x_19_p1  cap_p1  13
+    x_B20_22_p1  atrib_B20_22  1
+    x_B20_22_p1  cap_p1  83
     x_23_p1  atrib_23  1
     x_23_p1  cap_p1  32
     x_24_p1  atrib_24  1
@@ -366,13 +358,9 @@ COLUMNS
     x_B17_18_p2  atrib_B17_18  1
     x_B17_18_p2  cap_p2  55
     x_19_p2  atrib_19  1
-    x_19_p2  cap_p2  62
-    x_20_p2  atrib_20  1
-    x_20_p2  cap_p2  10
-    x_21_p2  atrib_21  1
-    x_21_p2  cap_p2  14
-    x_22_p2  atrib_22  1
-    x_22_p2  cap_p2  10
+    x_19_p2  cap_p2  13
+    x_B20_22_p2  atrib_B20_22  1
+    x_B20_22_p2  cap_p2  83
     x_23_p2  atrib_23  1
     x_23_p2  cap_p2  32
     x_24_p2  atrib_24  1
@@ -530,13 +518,9 @@ COLUMNS
     x_B17_18_p3  atrib_B17_18  1
     x_B17_18_p3  cap_p3  55
     x_19_p3  atrib_19  1
-    x_19_p3  cap_p3  62
-    x_20_p3  atrib_20  1
-    x_20_p3  cap_p3  10
-    x_21_p3  atrib_21  1
-    x_21_p3  cap_p3  14
-    x_22_p3  atrib_22  1
-    x_22_p3  cap_p3  10
+    x_19_p3  cap_p3  13
+    x_B20_22_p3  atrib_B20_22  1
+    x_B20_22_p3  cap_p3  83
     x_23_p3  atrib_23  1
     x_23_p3  cap_p3  32
     x_24_p3  atrib_24  1
@@ -694,13 +678,9 @@ COLUMNS
     x_B17_18_p4  atrib_B17_18  1
     x_B17_18_p4  cap_p4  55
     x_19_p4  atrib_19  1
-    x_19_p4  cap_p4  62
-    x_20_p4  atrib_20  1
-    x_20_p4  cap_p4  10
-    x_21_p4  atrib_21  1
-    x_21_p4  cap_p4  14
-    x_22_p4  atrib_22  1
-    x_22_p4  cap_p4  10
+    x_19_p4  cap_p4  13
+    x_B20_22_p4  atrib_B20_22  1
+    x_B20_22_p4  cap_p4  83
     x_23_p4  atrib_23  1
     x_23_p4  cap_p4  32
     x_24_p4  atrib_24  1
@@ -858,13 +838,9 @@ COLUMNS
     x_B17_18_p5  atrib_B17_18  1
     x_B17_18_p5  cap_p5  55
     x_19_p5  atrib_19  1
-    x_19_p5  cap_p5  62
-    x_20_p5  atrib_20  1
-    x_20_p5  cap_p5  10
-    x_21_p5  atrib_21  1
-    x_21_p5  cap_p5  14
-    x_22_p5  atrib_22  1
-    x_22_p5  cap_p5  10
+    x_19_p5  cap_p5  13
+    x_B20_22_p5  atrib_B20_22  1
+    x_B20_22_p5  cap_p5  83
     x_23_p5  atrib_23  1
     x_23_p5  cap_p5  32
     x_24_p5  atrib_24  1
@@ -1022,13 +998,9 @@ COLUMNS
     x_B17_18_p6  atrib_B17_18  1
     x_B17_18_p6  cap_p6  55
     x_19_p6  atrib_19  1
-    x_19_p6  cap_p6  62
-    x_20_p6  atrib_20  1
-    x_20_p6  cap_p6  10
-    x_21_p6  atrib_21  1
-    x_21_p6  cap_p6  14
-    x_22_p6  atrib_22  1
-    x_22_p6  cap_p6  10
+    x_19_p6  cap_p6  13
+    x_B20_22_p6  atrib_B20_22  1
+    x_B20_22_p6  cap_p6  83
     x_23_p6  atrib_23  1
     x_23_p6  cap_p6  32
     x_24_p6  atrib_24  1
@@ -1186,13 +1158,9 @@ COLUMNS
     x_B17_18_p7  atrib_B17_18  1
     x_B17_18_p7  cap_p7  55
     x_19_p7  atrib_19  1
-    x_19_p7  cap_p7  62
-    x_20_p7  atrib_20  1
-    x_20_p7  cap_p7  10
-    x_21_p7  atrib_21  1
-    x_21_p7  cap_p7  14
-    x_22_p7  atrib_22  1
-    x_22_p7  cap_p7  10
+    x_19_p7  cap_p7  13
+    x_B20_22_p7  atrib_B20_22  1
+    x_B20_22_p7  cap_p7  83
     x_23_p7  atrib_23  1
     x_23_p7  cap_p7  32
     x_24_p7  atrib_24  1
@@ -1350,13 +1318,9 @@ COLUMNS
     x_B17_18_p8  atrib_B17_18  1
     x_B17_18_p8  cap_p8  55
     x_19_p8  atrib_19  1
-    x_19_p8  cap_p8  62
-    x_20_p8  atrib_20  1
-    x_20_p8  cap_p8  10
-    x_21_p8  atrib_21  1
-    x_21_p8  cap_p8  14
-    x_22_p8  atrib_22  1
-    x_22_p8  cap_p8  10
+    x_19_p8  cap_p8  13
+    x_B20_22_p8  atrib_B20_22  1
+    x_B20_22_p8  cap_p8  83
     x_23_p8  atrib_23  1
     x_23_p8  cap_p8  32
     x_24_p8  atrib_24  1
@@ -1514,13 +1478,9 @@ COLUMNS
     x_B17_18_p9  atrib_B17_18  1
     x_B17_18_p9  cap_p9  55
     x_19_p9  atrib_19  1
-    x_19_p9  cap_p9  62
-    x_20_p9  atrib_20  1
-    x_20_p9  cap_p9  10
-    x_21_p9  atrib_21  1
-    x_21_p9  cap_p9  14
-    x_22_p9  atrib_22  1
-    x_22_p9  cap_p9  10
+    x_19_p9  cap_p9  13
+    x_B20_22_p9  atrib_B20_22  1
+    x_B20_22_p9  cap_p9  83
     x_23_p9  atrib_23  1
     x_23_p9  cap_p9  32
     x_24_p9  atrib_24  1
@@ -1678,13 +1638,9 @@ COLUMNS
     x_B17_18_p10  atrib_B17_18  1
     x_B17_18_p10  cap_p10  55
     x_19_p10  atrib_19  1
-    x_19_p10  cap_p10  62
-    x_20_p10  atrib_20  1
-    x_20_p10  cap_p10  10
-    x_21_p10  atrib_21  1
-    x_21_p10  cap_p10  14
-    x_22_p10  atrib_22  1
-    x_22_p10  cap_p10  10
+    x_19_p10  cap_p10  13
+    x_B20_22_p10  atrib_B20_22  1
+    x_B20_22_p10  cap_p10  83
     x_23_p10  atrib_23  1
     x_23_p10  cap_p10  32
     x_24_p10  atrib_24  1
@@ -1842,13 +1798,9 @@ COLUMNS
     x_B17_18_p11  atrib_B17_18  1
     x_B17_18_p11  cap_p11  55
     x_19_p11  atrib_19  1
-    x_19_p11  cap_p11  62
-    x_20_p11  atrib_20  1
-    x_20_p11  cap_p11  10
-    x_21_p11  atrib_21  1
-    x_21_p11  cap_p11  14
-    x_22_p11  atrib_22  1
-    x_22_p11  cap_p11  10
+    x_19_p11  cap_p11  13
+    x_B20_22_p11  atrib_B20_22  1
+    x_B20_22_p11  cap_p11  83
     x_23_p11  atrib_23  1
     x_23_p11  cap_p11  32
     x_24_p11  atrib_24  1
@@ -2006,13 +1958,9 @@ COLUMNS
     x_B17_18_p12  atrib_B17_18  1
     x_B17_18_p12  cap_p12  55
     x_19_p12  atrib_19  1
-    x_19_p12  cap_p12  62
-    x_20_p12  atrib_20  1
-    x_20_p12  cap_p12  10
-    x_21_p12  atrib_21  1
-    x_21_p12  cap_p12  14
-    x_22_p12  atrib_22  1
-    x_22_p12  cap_p12  10
+    x_19_p12  cap_p12  13
+    x_B20_22_p12  atrib_B20_22  1
+    x_B20_22_p12  cap_p12  83
     x_23_p12  atrib_23  1
     x_23_p12  cap_p12  32
     x_24_p12  atrib_24  1
@@ -2170,13 +2118,9 @@ COLUMNS
     x_B17_18_p13  atrib_B17_18  1
     x_B17_18_p13  cap_p13  55
     x_19_p13  atrib_19  1
-    x_19_p13  cap_p13  62
-    x_20_p13  atrib_20  1
-    x_20_p13  cap_p13  10
-    x_21_p13  atrib_21  1
-    x_21_p13  cap_p13  14
-    x_22_p13  atrib_22  1
-    x_22_p13  cap_p13  10
+    x_19_p13  cap_p13  13
+    x_B20_22_p13  atrib_B20_22  1
+    x_B20_22_p13  cap_p13  83
     x_23_p13  atrib_23  1
     x_23_p13  cap_p13  32
     x_24_p13  atrib_24  1
@@ -2334,13 +2278,9 @@ COLUMNS
     x_B17_18_p14  atrib_B17_18  1
     x_B17_18_p14  cap_p14  55
     x_19_p14  atrib_19  1
-    x_19_p14  cap_p14  62
-    x_20_p14  atrib_20  1
-    x_20_p14  cap_p14  10
-    x_21_p14  atrib_21  1
-    x_21_p14  cap_p14  14
-    x_22_p14  atrib_22  1
-    x_22_p14  cap_p14  10
+    x_19_p14  cap_p14  13
+    x_B20_22_p14  atrib_B20_22  1
+    x_B20_22_p14  cap_p14  83
     x_23_p14  atrib_23  1
     x_23_p14  cap_p14  32
     x_24_p14  atrib_24  1
@@ -2498,13 +2438,9 @@ COLUMNS
     x_B17_18_p15  atrib_B17_18  1
     x_B17_18_p15  cap_p15  55
     x_19_p15  atrib_19  1
-    x_19_p15  cap_p15  62
-    x_20_p15  atrib_20  1
-    x_20_p15  cap_p15  10
-    x_21_p15  atrib_21  1
-    x_21_p15  cap_p15  14
-    x_22_p15  atrib_22  1
-    x_22_p15  cap_p15  10
+    x_19_p15  cap_p15  13
+    x_B20_22_p15  atrib_B20_22  1
+    x_B20_22_p15  cap_p15  83
     x_23_p15  atrib_23  1
     x_23_p15  cap_p15  32
     x_24_p15  atrib_24  1
@@ -2662,13 +2598,9 @@ COLUMNS
     x_B17_18_p16  atrib_B17_18  1
     x_B17_18_p16  cap_p16  55
     x_19_p16  atrib_19  1
-    x_19_p16  cap_p16  62
-    x_20_p16  atrib_20  1
-    x_20_p16  cap_p16  10
-    x_21_p16  atrib_21  1
-    x_21_p16  cap_p16  14
-    x_22_p16  atrib_22  1
-    x_22_p16  cap_p16  10
+    x_19_p16  cap_p16  13
+    x_B20_22_p16  atrib_B20_22  1
+    x_B20_22_p16  cap_p16  83
     x_23_p16  atrib_23  1
     x_23_p16  cap_p16  32
     x_24_p16  atrib_24  1
@@ -2826,13 +2758,9 @@ COLUMNS
     x_B17_18_p17  atrib_B17_18  1
     x_B17_18_p17  cap_p17  55
     x_19_p17  atrib_19  1
-    x_19_p17  cap_p17  62
-    x_20_p17  atrib_20  1
-    x_20_p17  cap_p17  10
-    x_21_p17  atrib_21  1
-    x_21_p17  cap_p17  14
-    x_22_p17  atrib_22  1
-    x_22_p17  cap_p17  10
+    x_19_p17  cap_p17  13
+    x_B20_22_p17  atrib_B20_22  1
+    x_B20_22_p17  cap_p17  83
     x_23_p17  atrib_23  1
     x_23_p17  cap_p17  32
     x_24_p17  atrib_24  1
@@ -2990,13 +2918,9 @@ COLUMNS
     x_B17_18_p18  atrib_B17_18  1
     x_B17_18_p18  cap_p18  55
     x_19_p18  atrib_19  1
-    x_19_p18  cap_p18  62
-    x_20_p18  atrib_20  1
-    x_20_p18  cap_p18  10
-    x_21_p18  atrib_21  1
-    x_21_p18  cap_p18  14
-    x_22_p18  atrib_22  1
-    x_22_p18  cap_p18  10
+    x_19_p18  cap_p18  13
+    x_B20_22_p18  atrib_B20_22  1
+    x_B20_22_p18  cap_p18  83
     x_23_p18  atrib_23  1
     x_23_p18  cap_p18  32
     x_24_p18  atrib_24  1
@@ -3154,13 +3078,9 @@ COLUMNS
     x_B17_18_p19  atrib_B17_18  1
     x_B17_18_p19  cap_p19  55
     x_19_p19  atrib_19  1
-    x_19_p19  cap_p19  62
-    x_20_p19  atrib_20  1
-    x_20_p19  cap_p19  10
-    x_21_p19  atrib_21  1
-    x_21_p19  cap_p19  14
-    x_22_p19  atrib_22  1
-    x_22_p19  cap_p19  10
+    x_19_p19  cap_p19  13
+    x_B20_22_p19  atrib_B20_22  1
+    x_B20_22_p19  cap_p19  83
     x_23_p19  atrib_23  1
     x_23_p19  cap_p19  32
     x_24_p19  atrib_24  1
@@ -3318,13 +3238,9 @@ COLUMNS
     x_B17_18_p20  atrib_B17_18  1
     x_B17_18_p20  cap_p20  55
     x_19_p20  atrib_19  1
-    x_19_p20  cap_p20  62
-    x_20_p20  atrib_20  1
-    x_20_p20  cap_p20  10
-    x_21_p20  atrib_21  1
-    x_21_p20  cap_p20  14
-    x_22_p20  atrib_22  1
-    x_22_p20  cap_p20  10
+    x_19_p20  cap_p20  13
+    x_B20_22_p20  atrib_B20_22  1
+    x_B20_22_p20  cap_p20  83
     x_23_p20  atrib_23  1
     x_23_p20  cap_p20  32
     x_24_p20  atrib_24  1
@@ -3482,13 +3398,9 @@ COLUMNS
     x_B17_18_p21  atrib_B17_18  1
     x_B17_18_p21  cap_p21  55
     x_19_p21  atrib_19  1
-    x_19_p21  cap_p21  62
-    x_20_p21  atrib_20  1
-    x_20_p21  cap_p21  10
-    x_21_p21  atrib_21  1
-    x_21_p21  cap_p21  14
-    x_22_p21  atrib_22  1
-    x_22_p21  cap_p21  10
+    x_19_p21  cap_p21  13
+    x_B20_22_p21  atrib_B20_22  1
+    x_B20_22_p21  cap_p21  83
     x_23_p21  atrib_23  1
     x_23_p21  cap_p21  32
     x_24_p21  atrib_24  1
@@ -3646,13 +3558,9 @@ COLUMNS
     x_B17_18_p22  atrib_B17_18  1
     x_B17_18_p22  cap_p22  55
     x_19_p22  atrib_19  1
-    x_19_p22  cap_p22  62
-    x_20_p22  atrib_20  1
-    x_20_p22  cap_p22  10
-    x_21_p22  atrib_21  1
-    x_21_p22  cap_p22  14
-    x_22_p22  atrib_22  1
-    x_22_p22  cap_p22  10
+    x_19_p22  cap_p22  13
+    x_B20_22_p22  atrib_B20_22  1
+    x_B20_22_p22  cap_p22  83
     x_23_p22  atrib_23  1
     x_23_p22  cap_p22  32
     x_24_p22  atrib_24  1
@@ -3810,13 +3718,9 @@ COLUMNS
     x_B17_18_p23  atrib_B17_18  1
     x_B17_18_p23  cap_p23  55
     x_19_p23  atrib_19  1
-    x_19_p23  cap_p23  62
-    x_20_p23  atrib_20  1
-    x_20_p23  cap_p23  10
-    x_21_p23  atrib_21  1
-    x_21_p23  cap_p23  14
-    x_22_p23  atrib_22  1
-    x_22_p23  cap_p23  10
+    x_19_p23  cap_p23  13
+    x_B20_22_p23  atrib_B20_22  1
+    x_B20_22_p23  cap_p23  83
     x_23_p23  atrib_23  1
     x_23_p23  cap_p23  32
     x_24_p23  atrib_24  1
@@ -3974,13 +3878,9 @@ COLUMNS
     x_B17_18_p24  atrib_B17_18  1
     x_B17_18_p24  cap_p24  55
     x_19_p24  atrib_19  1
-    x_19_p24  cap_p24  62
-    x_20_p24  atrib_20  1
-    x_20_p24  cap_p24  10
-    x_21_p24  atrib_21  1
-    x_21_p24  cap_p24  14
-    x_22_p24  atrib_22  1
-    x_22_p24  cap_p24  10
+    x_19_p24  cap_p24  13
+    x_B20_22_p24  atrib_B20_22  1
+    x_B20_22_p24  cap_p24  83
     x_23_p24  atrib_23  1
     x_23_p24  cap_p24  32
     x_24_p24  atrib_24  1
@@ -4138,13 +4038,9 @@ COLUMNS
     x_B17_18_p25  atrib_B17_18  1
     x_B17_18_p25  cap_p25  55
     x_19_p25  atrib_19  1
-    x_19_p25  cap_p25  62
-    x_20_p25  atrib_20  1
-    x_20_p25  cap_p25  10
-    x_21_p25  atrib_21  1
-    x_21_p25  cap_p25  14
-    x_22_p25  atrib_22  1
-    x_22_p25  cap_p25  10
+    x_19_p25  cap_p25  13
+    x_B20_22_p25  atrib_B20_22  1
+    x_B20_22_p25  cap_p25  83
     x_23_p25  atrib_23  1
     x_23_p25  cap_p25  32
     x_24_p25  atrib_24  1
@@ -4302,13 +4198,9 @@ COLUMNS
     x_B17_18_p26  atrib_B17_18  1
     x_B17_18_p26  cap_p26  55
     x_19_p26  atrib_19  1
-    x_19_p26  cap_p26  62
-    x_20_p26  atrib_20  1
-    x_20_p26  cap_p26  10
-    x_21_p26  atrib_21  1
-    x_21_p26  cap_p26  14
-    x_22_p26  atrib_22  1
-    x_22_p26  cap_p26  10
+    x_19_p26  cap_p26  13
+    x_B20_22_p26  atrib_B20_22  1
+    x_B20_22_p26  cap_p26  83
     x_23_p26  atrib_23  1
     x_23_p26  cap_p26  32
     x_24_p26  atrib_24  1
@@ -4466,13 +4358,9 @@ COLUMNS
     x_B17_18_p27  atrib_B17_18  1
     x_B17_18_p27  cap_p27  55
     x_19_p27  atrib_19  1
-    x_19_p27  cap_p27  62
-    x_20_p27  atrib_20  1
-    x_20_p27  cap_p27  10
-    x_21_p27  atrib_21  1
-    x_21_p27  cap_p27  14
-    x_22_p27  atrib_22  1
-    x_22_p27  cap_p27  10
+    x_19_p27  cap_p27  13
+    x_B20_22_p27  atrib_B20_22  1
+    x_B20_22_p27  cap_p27  83
     x_23_p27  atrib_23  1
     x_23_p27  cap_p27  32
     x_24_p27  atrib_24  1
@@ -4630,13 +4518,9 @@ COLUMNS
     x_B17_18_p28  atrib_B17_18  1
     x_B17_18_p28  cap_p28  55
     x_19_p28  atrib_19  1
-    x_19_p28  cap_p28  62
-    x_20_p28  atrib_20  1
-    x_20_p28  cap_p28  10
-    x_21_p28  atrib_21  1
-    x_21_p28  cap_p28  14
-    x_22_p28  atrib_22  1
-    x_22_p28  cap_p28  10
+    x_19_p28  cap_p28  13
+    x_B20_22_p28  atrib_B20_22  1
+    x_B20_22_p28  cap_p28  83
     x_23_p28  atrib_23  1
     x_23_p28  cap_p28  32
     x_24_p28  atrib_24  1
@@ -4794,13 +4678,9 @@ COLUMNS
     x_B17_18_p29  atrib_B17_18  1
     x_B17_18_p29  cap_p29  55
     x_19_p29  atrib_19  1
-    x_19_p29  cap_p29  62
-    x_20_p29  atrib_20  1
-    x_20_p29  cap_p29  10
-    x_21_p29  atrib_21  1
-    x_21_p29  cap_p29  14
-    x_22_p29  atrib_22  1
-    x_22_p29  cap_p29  10
+    x_19_p29  cap_p29  13
+    x_B20_22_p29  atrib_B20_22  1
+    x_B20_22_p29  cap_p29  83
     x_23_p29  atrib_23  1
     x_23_p29  cap_p29  32
     x_24_p29  atrib_24  1
@@ -4958,13 +4838,9 @@ COLUMNS
     x_B17_18_p30  atrib_B17_18  1
     x_B17_18_p30  cap_p30  55
     x_19_p30  atrib_19  1
-    x_19_p30  cap_p30  62
-    x_20_p30  atrib_20  1
-    x_20_p30  cap_p30  10
-    x_21_p30  atrib_21  1
-    x_21_p30  cap_p30  14
-    x_22_p30  atrib_22  1
-    x_22_p30  cap_p30  10
+    x_19_p30  cap_p30  13
+    x_B20_22_p30  atrib_B20_22  1
+    x_B20_22_p30  cap_p30  83
     x_23_p30  atrib_23  1
     x_23_p30  cap_p30  32
     x_24_p30  atrib_24  1
@@ -5122,13 +4998,9 @@ COLUMNS
     x_B17_18_p31  atrib_B17_18  1
     x_B17_18_p31  cap_p31  55
     x_19_p31  atrib_19  1
-    x_19_p31  cap_p31  62
-    x_20_p31  atrib_20  1
-    x_20_p31  cap_p31  10
-    x_21_p31  atrib_21  1
-    x_21_p31  cap_p31  14
-    x_22_p31  atrib_22  1
-    x_22_p31  cap_p31  10
+    x_19_p31  cap_p31  13
+    x_B20_22_p31  atrib_B20_22  1
+    x_B20_22_p31  cap_p31  83
     x_23_p31  atrib_23  1
     x_23_p31  cap_p31  32
     x_24_p31  atrib_24  1
@@ -5286,13 +5158,9 @@ COLUMNS
     x_B17_18_p32  atrib_B17_18  1
     x_B17_18_p32  cap_p32  55
     x_19_p32  atrib_19  1
-    x_19_p32  cap_p32  62
-    x_20_p32  atrib_20  1
-    x_20_p32  cap_p32  10
-    x_21_p32  atrib_21  1
-    x_21_p32  cap_p32  14
-    x_22_p32  atrib_22  1
-    x_22_p32  cap_p32  10
+    x_19_p32  cap_p32  13
+    x_B20_22_p32  atrib_B20_22  1
+    x_B20_22_p32  cap_p32  83
     x_23_p32  atrib_23  1
     x_23_p32  cap_p32  32
     x_24_p32  atrib_24  1
@@ -5450,13 +5318,9 @@ COLUMNS
     x_B17_18_p33  atrib_B17_18  1
     x_B17_18_p33  cap_p33  55
     x_19_p33  atrib_19  1
-    x_19_p33  cap_p33  62
-    x_20_p33  atrib_20  1
-    x_20_p33  cap_p33  10
-    x_21_p33  atrib_21  1
-    x_21_p33  cap_p33  14
-    x_22_p33  atrib_22  1
-    x_22_p33  cap_p33  10
+    x_19_p33  cap_p33  13
+    x_B20_22_p33  atrib_B20_22  1
+    x_B20_22_p33  cap_p33  83
     x_23_p33  atrib_23  1
     x_23_p33  cap_p33  32
     x_24_p33  atrib_24  1
@@ -5614,13 +5478,9 @@ COLUMNS
     x_B17_18_p34  atrib_B17_18  1
     x_B17_18_p34  cap_p34  55
     x_19_p34  atrib_19  1
-    x_19_p34  cap_p34  62
-    x_20_p34  atrib_20  1
-    x_20_p34  cap_p34  10
-    x_21_p34  atrib_21  1
-    x_21_p34  cap_p34  14
-    x_22_p34  atrib_22  1
-    x_22_p34  cap_p34  10
+    x_19_p34  cap_p34  13
+    x_B20_22_p34  atrib_B20_22  1
+    x_B20_22_p34  cap_p34  83
     x_23_p34  atrib_23  1
     x_23_p34  cap_p34  32
     x_24_p34  atrib_24  1
@@ -5778,13 +5638,9 @@ COLUMNS
     x_B17_18_p35  atrib_B17_18  1
     x_B17_18_p35  cap_p35  55
     x_19_p35  atrib_19  1
-    x_19_p35  cap_p35  62
-    x_20_p35  atrib_20  1
-    x_20_p35  cap_p35  10
-    x_21_p35  atrib_21  1
-    x_21_p35  cap_p35  14
-    x_22_p35  atrib_22  1
-    x_22_p35  cap_p35  10
+    x_19_p35  cap_p35  13
+    x_B20_22_p35  atrib_B20_22  1
+    x_B20_22_p35  cap_p35  83
     x_23_p35  atrib_23  1
     x_23_p35  cap_p35  32
     x_24_p35  atrib_24  1
@@ -5942,13 +5798,9 @@ COLUMNS
     x_B17_18_p36  atrib_B17_18  1
     x_B17_18_p36  cap_p36  55
     x_19_p36  atrib_19  1
-    x_19_p36  cap_p36  62
-    x_20_p36  atrib_20  1
-    x_20_p36  cap_p36  10
-    x_21_p36  atrib_21  1
-    x_21_p36  cap_p36  14
-    x_22_p36  atrib_22  1
-    x_22_p36  cap_p36  10
+    x_19_p36  cap_p36  13
+    x_B20_22_p36  atrib_B20_22  1
+    x_B20_22_p36  cap_p36  83
     x_23_p36  atrib_23  1
     x_23_p36  cap_p36  32
     x_24_p36  atrib_24  1
@@ -6106,13 +5958,9 @@ COLUMNS
     x_B17_18_p37  atrib_B17_18  1
     x_B17_18_p37  cap_p37  55
     x_19_p37  atrib_19  1
-    x_19_p37  cap_p37  62
-    x_20_p37  atrib_20  1
-    x_20_p37  cap_p37  10
-    x_21_p37  atrib_21  1
-    x_21_p37  cap_p37  14
-    x_22_p37  atrib_22  1
-    x_22_p37  cap_p37  10
+    x_19_p37  cap_p37  13
+    x_B20_22_p37  atrib_B20_22  1
+    x_B20_22_p37  cap_p37  83
     x_23_p37  atrib_23  1
     x_23_p37  cap_p37  32
     x_24_p37  atrib_24  1
@@ -6270,13 +6118,9 @@ COLUMNS
     x_B17_18_p38  atrib_B17_18  1
     x_B17_18_p38  cap_p38  55
     x_19_p38  atrib_19  1
-    x_19_p38  cap_p38  62
-    x_20_p38  atrib_20  1
-    x_20_p38  cap_p38  10
-    x_21_p38  atrib_21  1
-    x_21_p38  cap_p38  14
-    x_22_p38  atrib_22  1
-    x_22_p38  cap_p38  10
+    x_19_p38  cap_p38  13
+    x_B20_22_p38  atrib_B20_22  1
+    x_B20_22_p38  cap_p38  83
     x_23_p38  atrib_23  1
     x_23_p38  cap_p38  32
     x_24_p38  atrib_24  1
@@ -6434,13 +6278,9 @@ COLUMNS
     x_B17_18_p39  atrib_B17_18  1
     x_B17_18_p39  cap_p39  55
     x_19_p39  atrib_19  1
-    x_19_p39  cap_p39  62
-    x_20_p39  atrib_20  1
-    x_20_p39  cap_p39  10
-    x_21_p39  atrib_21  1
-    x_21_p39  cap_p39  14
-    x_22_p39  atrib_22  1
-    x_22_p39  cap_p39  10
+    x_19_p39  cap_p39  13
+    x_B20_22_p39  atrib_B20_22  1
+    x_B20_22_p39  cap_p39  83
     x_23_p39  atrib_23  1
     x_23_p39  cap_p39  32
     x_24_p39  atrib_24  1
@@ -6598,13 +6438,9 @@ COLUMNS
     x_B17_18_p40  atrib_B17_18  1
     x_B17_18_p40  cap_p40  55
     x_19_p40  atrib_19  1
-    x_19_p40  cap_p40  62
-    x_20_p40  atrib_20  1
-    x_20_p40  cap_p40  10
-    x_21_p40  atrib_21  1
-    x_21_p40  cap_p40  14
-    x_22_p40  atrib_22  1
-    x_22_p40  cap_p40  10
+    x_19_p40  cap_p40  13
+    x_B20_22_p40  atrib_B20_22  1
+    x_B20_22_p40  cap_p40  83
     x_23_p40  atrib_23  1
     x_23_p40  cap_p40  32
     x_24_p40  atrib_24  1
@@ -6762,13 +6598,9 @@ COLUMNS
     x_B17_18_p41  atrib_B17_18  1
     x_B17_18_p41  cap_p41  55
     x_19_p41  atrib_19  1
-    x_19_p41  cap_p41  62
-    x_20_p41  atrib_20  1
-    x_20_p41  cap_p41  10
-    x_21_p41  atrib_21  1
-    x_21_p41  cap_p41  14
-    x_22_p41  atrib_22  1
-    x_22_p41  cap_p41  10
+    x_19_p41  cap_p41  13
+    x_B20_22_p41  atrib_B20_22  1
+    x_B20_22_p41  cap_p41  83
     x_23_p41  atrib_23  1
     x_23_p41  cap_p41  32
     x_24_p41  atrib_24  1
@@ -6926,13 +6758,9 @@ COLUMNS
     x_B17_18_p42  atrib_B17_18  1
     x_B17_18_p42  cap_p42  55
     x_19_p42  atrib_19  1
-    x_19_p42  cap_p42  62
-    x_20_p42  atrib_20  1
-    x_20_p42  cap_p42  10
-    x_21_p42  atrib_21  1
-    x_21_p42  cap_p42  14
-    x_22_p42  atrib_22  1
-    x_22_p42  cap_p42  10
+    x_19_p42  cap_p42  13
+    x_B20_22_p42  atrib_B20_22  1
+    x_B20_22_p42  cap_p42  83
     x_23_p42  atrib_23  1
     x_23_p42  cap_p42  32
     x_24_p42  atrib_24  1
@@ -7090,13 +6918,9 @@ COLUMNS
     x_B17_18_p43  atrib_B17_18  1
     x_B17_18_p43  cap_p43  55
     x_19_p43  atrib_19  1
-    x_19_p43  cap_p43  62
-    x_20_p43  atrib_20  1
-    x_20_p43  cap_p43  10
-    x_21_p43  atrib_21  1
-    x_21_p43  cap_p43  14
-    x_22_p43  atrib_22  1
-    x_22_p43  cap_p43  10
+    x_19_p43  cap_p43  13
+    x_B20_22_p43  atrib_B20_22  1
+    x_B20_22_p43  cap_p43  83
     x_23_p43  atrib_23  1
     x_23_p43  cap_p43  32
     x_24_p43  atrib_24  1
@@ -7254,13 +7078,9 @@ COLUMNS
     x_B17_18_p44  atrib_B17_18  1
     x_B17_18_p44  cap_p44  55
     x_19_p44  atrib_19  1
-    x_19_p44  cap_p44  62
-    x_20_p44  atrib_20  1
-    x_20_p44  cap_p44  10
-    x_21_p44  atrib_21  1
-    x_21_p44  cap_p44  14
-    x_22_p44  atrib_22  1
-    x_22_p44  cap_p44  10
+    x_19_p44  cap_p44  13
+    x_B20_22_p44  atrib_B20_22  1
+    x_B20_22_p44  cap_p44  83
     x_23_p44  atrib_23  1
     x_23_p44  cap_p44  32
     x_24_p44  atrib_24  1
@@ -7418,13 +7238,9 @@ COLUMNS
     x_B17_18_p45  atrib_B17_18  1
     x_B17_18_p45  cap_p45  55
     x_19_p45  atrib_19  1
-    x_19_p45  cap_p45  62
-    x_20_p45  atrib_20  1
-    x_20_p45  cap_p45  10
-    x_21_p45  atrib_21  1
-    x_21_p45  cap_p45  14
-    x_22_p45  atrib_22  1
-    x_22_p45  cap_p45  10
+    x_19_p45  cap_p45  13
+    x_B20_22_p45  atrib_B20_22  1
+    x_B20_22_p45  cap_p45  83
     x_23_p45  atrib_23  1
     x_23_p45  cap_p45  32
     x_24_p45  atrib_24  1
@@ -7582,13 +7398,9 @@ COLUMNS
     x_B17_18_p46  atrib_B17_18  1
     x_B17_18_p46  cap_p46  55
     x_19_p46  atrib_19  1
-    x_19_p46  cap_p46  62
-    x_20_p46  atrib_20  1
-    x_20_p46  cap_p46  10
-    x_21_p46  atrib_21  1
-    x_21_p46  cap_p46  14
-    x_22_p46  atrib_22  1
-    x_22_p46  cap_p46  10
+    x_19_p46  cap_p46  13
+    x_B20_22_p46  atrib_B20_22  1
+    x_B20_22_p46  cap_p46  83
     x_23_p46  atrib_23  1
     x_23_p46  cap_p46  32
     x_24_p46  atrib_24  1
@@ -7746,13 +7558,9 @@ COLUMNS
     x_B17_18_p47  atrib_B17_18  1
     x_B17_18_p47  cap_p47  55
     x_19_p47  atrib_19  1
-    x_19_p47  cap_p47  62
-    x_20_p47  atrib_20  1
-    x_20_p47  cap_p47  10
-    x_21_p47  atrib_21  1
-    x_21_p47  cap_p47  14
-    x_22_p47  atrib_22  1
-    x_22_p47  cap_p47  10
+    x_19_p47  cap_p47  13
+    x_B20_22_p47  atrib_B20_22  1
+    x_B20_22_p47  cap_p47  83
     x_23_p47  atrib_23  1
     x_23_p47  cap_p47  32
     x_24_p47  atrib_24  1
@@ -7910,13 +7718,9 @@ COLUMNS
     x_B17_18_p48  atrib_B17_18  1
     x_B17_18_p48  cap_p48  55
     x_19_p48  atrib_19  1
-    x_19_p48  cap_p48  62
-    x_20_p48  atrib_20  1
-    x_20_p48  cap_p48  10
-    x_21_p48  atrib_21  1
-    x_21_p48  cap_p48  14
-    x_22_p48  atrib_22  1
-    x_22_p48  cap_p48  10
+    x_19_p48  cap_p48  13
+    x_B20_22_p48  atrib_B20_22  1
+    x_B20_22_p48  cap_p48  83
     x_23_p48  atrib_23  1
     x_23_p48  cap_p48  32
     x_24_p48  atrib_24  1
@@ -8074,13 +7878,9 @@ COLUMNS
     x_B17_18_p49  atrib_B17_18  1
     x_B17_18_p49  cap_p49  55
     x_19_p49  atrib_19  1
-    x_19_p49  cap_p49  62
-    x_20_p49  atrib_20  1
-    x_20_p49  cap_p49  10
-    x_21_p49  atrib_21  1
-    x_21_p49  cap_p49  14
-    x_22_p49  atrib_22  1
-    x_22_p49  cap_p49  10
+    x_19_p49  cap_p49  13
+    x_B20_22_p49  atrib_B20_22  1
+    x_B20_22_p49  cap_p49  83
     x_23_p49  atrib_23  1
     x_23_p49  cap_p49  32
     x_24_p49  atrib_24  1
@@ -8238,13 +8038,9 @@ COLUMNS
     x_B17_18_p50  atrib_B17_18  1
     x_B17_18_p50  cap_p50  55
     x_19_p50  atrib_19  1
-    x_19_p50  cap_p50  62
-    x_20_p50  atrib_20  1
-    x_20_p50  cap_p50  10
-    x_21_p50  atrib_21  1
-    x_21_p50  cap_p50  14
-    x_22_p50  atrib_22  1
-    x_22_p50  cap_p50  10
+    x_19_p50  cap_p50  13
+    x_B20_22_p50  atrib_B20_22  1
+    x_B20_22_p50  cap_p50  83
     x_23_p50  atrib_23  1
     x_23_p50  cap_p50  32
     x_24_p50  atrib_24  1
@@ -8402,13 +8198,9 @@ COLUMNS
     x_B17_18_p51  atrib_B17_18  1
     x_B17_18_p51  cap_p51  55
     x_19_p51  atrib_19  1
-    x_19_p51  cap_p51  62
-    x_20_p51  atrib_20  1
-    x_20_p51  cap_p51  10
-    x_21_p51  atrib_21  1
-    x_21_p51  cap_p51  14
-    x_22_p51  atrib_22  1
-    x_22_p51  cap_p51  10
+    x_19_p51  cap_p51  13
+    x_B20_22_p51  atrib_B20_22  1
+    x_B20_22_p51  cap_p51  83
     x_23_p51  atrib_23  1
     x_23_p51  cap_p51  32
     x_24_p51  atrib_24  1
@@ -8566,13 +8358,9 @@ COLUMNS
     x_B17_18_p52  atrib_B17_18  1
     x_B17_18_p52  cap_p52  55
     x_19_p52  atrib_19  1
-    x_19_p52  cap_p52  62
-    x_20_p52  atrib_20  1
-    x_20_p52  cap_p52  10
-    x_21_p52  atrib_21  1
-    x_21_p52  cap_p52  14
-    x_22_p52  atrib_22  1
-    x_22_p52  cap_p52  10
+    x_19_p52  cap_p52  13
+    x_B20_22_p52  atrib_B20_22  1
+    x_B20_22_p52  cap_p52  83
     x_23_p52  atrib_23  1
     x_23_p52  cap_p52  32
     x_24_p52  atrib_24  1
@@ -8730,13 +8518,9 @@ COLUMNS
     x_B17_18_p53  atrib_B17_18  1
     x_B17_18_p53  cap_p53  55
     x_19_p53  atrib_19  1
-    x_19_p53  cap_p53  62
-    x_20_p53  atrib_20  1
-    x_20_p53  cap_p53  10
-    x_21_p53  atrib_21  1
-    x_21_p53  cap_p53  14
-    x_22_p53  atrib_22  1
-    x_22_p53  cap_p53  10
+    x_19_p53  cap_p53  13
+    x_B20_22_p53  atrib_B20_22  1
+    x_B20_22_p53  cap_p53  83
     x_23_p53  atrib_23  1
     x_23_p53  cap_p53  32
     x_24_p53  atrib_24  1
@@ -8894,13 +8678,9 @@ COLUMNS
     x_B17_18_p54  atrib_B17_18  1
     x_B17_18_p54  cap_p54  55
     x_19_p54  atrib_19  1
-    x_19_p54  cap_p54  62
-    x_20_p54  atrib_20  1
-    x_20_p54  cap_p54  10
-    x_21_p54  atrib_21  1
-    x_21_p54  cap_p54  14
-    x_22_p54  atrib_22  1
-    x_22_p54  cap_p54  10
+    x_19_p54  cap_p54  13
+    x_B20_22_p54  atrib_B20_22  1
+    x_B20_22_p54  cap_p54  83
     x_23_p54  atrib_23  1
     x_23_p54  cap_p54  32
     x_24_p54  atrib_24  1
@@ -9058,13 +8838,9 @@ COLUMNS
     x_B17_18_p55  atrib_B17_18  1
     x_B17_18_p55  cap_p55  55
     x_19_p55  atrib_19  1
-    x_19_p55  cap_p55  62
-    x_20_p55  atrib_20  1
-    x_20_p55  cap_p55  10
-    x_21_p55  atrib_21  1
-    x_21_p55  cap_p55  14
-    x_22_p55  atrib_22  1
-    x_22_p55  cap_p55  10
+    x_19_p55  cap_p55  13
+    x_B20_22_p55  atrib_B20_22  1
+    x_B20_22_p55  cap_p55  83
     x_23_p55  atrib_23  1
     x_23_p55  cap_p55  32
     x_24_p55  atrib_24  1
@@ -9222,13 +8998,9 @@ COLUMNS
     x_B17_18_p56  atrib_B17_18  1
     x_B17_18_p56  cap_p56  55
     x_19_p56  atrib_19  1
-    x_19_p56  cap_p56  62
-    x_20_p56  atrib_20  1
-    x_20_p56  cap_p56  10
-    x_21_p56  atrib_21  1
-    x_21_p56  cap_p56  14
-    x_22_p56  atrib_22  1
-    x_22_p56  cap_p56  10
+    x_19_p56  cap_p56  13
+    x_B20_22_p56  atrib_B20_22  1
+    x_B20_22_p56  cap_p56  83
     x_23_p56  atrib_23  1
     x_23_p56  cap_p56  32
     x_24_p56  atrib_24  1
@@ -9386,13 +9158,9 @@ COLUMNS
     x_B17_18_p57  atrib_B17_18  1
     x_B17_18_p57  cap_p57  55
     x_19_p57  atrib_19  1
-    x_19_p57  cap_p57  62
-    x_20_p57  atrib_20  1
-    x_20_p57  cap_p57  10
-    x_21_p57  atrib_21  1
-    x_21_p57  cap_p57  14
-    x_22_p57  atrib_22  1
-    x_22_p57  cap_p57  10
+    x_19_p57  cap_p57  13
+    x_B20_22_p57  atrib_B20_22  1
+    x_B20_22_p57  cap_p57  83
     x_23_p57  atrib_23  1
     x_23_p57  cap_p57  32
     x_24_p57  atrib_24  1
@@ -9550,13 +9318,9 @@ COLUMNS
     x_B17_18_p58  atrib_B17_18  1
     x_B17_18_p58  cap_p58  55
     x_19_p58  atrib_19  1
-    x_19_p58  cap_p58  62
-    x_20_p58  atrib_20  1
-    x_20_p58  cap_p58  10
-    x_21_p58  atrib_21  1
-    x_21_p58  cap_p58  14
-    x_22_p58  atrib_22  1
-    x_22_p58  cap_p58  10
+    x_19_p58  cap_p58  13
+    x_B20_22_p58  atrib_B20_22  1
+    x_B20_22_p58  cap_p58  83
     x_23_p58  atrib_23  1
     x_23_p58  cap_p58  32
     x_24_p58  atrib_24  1
@@ -9714,13 +9478,9 @@ COLUMNS
     x_B17_18_p59  atrib_B17_18  1
     x_B17_18_p59  cap_p59  55
     x_19_p59  atrib_19  1
-    x_19_p59  cap_p59  62
-    x_20_p59  atrib_20  1
-    x_20_p59  cap_p59  10
-    x_21_p59  atrib_21  1
-    x_21_p59  cap_p59  14
-    x_22_p59  atrib_22  1
-    x_22_p59  cap_p59  10
+    x_19_p59  cap_p59  13
+    x_B20_22_p59  atrib_B20_22  1
+    x_B20_22_p59  cap_p59  83
     x_23_p59  atrib_23  1
     x_23_p59  cap_p59  32
     x_24_p59  atrib_24  1
@@ -9878,13 +9638,9 @@ COLUMNS
     x_B17_18_p60  atrib_B17_18  1
     x_B17_18_p60  cap_p60  55
     x_19_p60  atrib_19  1
-    x_19_p60  cap_p60  62
-    x_20_p60  atrib_20  1
-    x_20_p60  cap_p60  10
-    x_21_p60  atrib_21  1
-    x_21_p60  cap_p60  14
-    x_22_p60  atrib_22  1
-    x_22_p60  cap_p60  10
+    x_19_p60  cap_p60  13
+    x_B20_22_p60  atrib_B20_22  1
+    x_B20_22_p60  cap_p60  83
     x_23_p60  atrib_23  1
     x_23_p60  cap_p60  32
     x_24_p60  atrib_24  1
@@ -10042,13 +9798,9 @@ COLUMNS
     x_B17_18_p61  atrib_B17_18  1
     x_B17_18_p61  cap_p61  55
     x_19_p61  atrib_19  1
-    x_19_p61  cap_p61  62
-    x_20_p61  atrib_20  1
-    x_20_p61  cap_p61  10
-    x_21_p61  atrib_21  1
-    x_21_p61  cap_p61  14
-    x_22_p61  atrib_22  1
-    x_22_p61  cap_p61  10
+    x_19_p61  cap_p61  13
+    x_B20_22_p61  atrib_B20_22  1
+    x_B20_22_p61  cap_p61  83
     x_23_p61  atrib_23  1
     x_23_p61  cap_p61  32
     x_24_p61  atrib_24  1
@@ -10206,13 +9958,9 @@ COLUMNS
     x_B17_18_p62  atrib_B17_18  1
     x_B17_18_p62  cap_p62  55
     x_19_p62  atrib_19  1
-    x_19_p62  cap_p62  62
-    x_20_p62  atrib_20  1
-    x_20_p62  cap_p62  10
-    x_21_p62  atrib_21  1
-    x_21_p62  cap_p62  14
-    x_22_p62  atrib_22  1
-    x_22_p62  cap_p62  10
+    x_19_p62  cap_p62  13
+    x_B20_22_p62  atrib_B20_22  1
+    x_B20_22_p62  cap_p62  83
     x_23_p62  atrib_23  1
     x_23_p62  cap_p62  32
     x_24_p62  atrib_24  1
@@ -10370,13 +10118,9 @@ COLUMNS
     x_B17_18_p63  atrib_B17_18  1
     x_B17_18_p63  cap_p63  55
     x_19_p63  atrib_19  1
-    x_19_p63  cap_p63  62
-    x_20_p63  atrib_20  1
-    x_20_p63  cap_p63  10
-    x_21_p63  atrib_21  1
-    x_21_p63  cap_p63  14
-    x_22_p63  atrib_22  1
-    x_22_p63  cap_p63  10
+    x_19_p63  cap_p63  13
+    x_B20_22_p63  atrib_B20_22  1
+    x_B20_22_p63  cap_p63  83
     x_23_p63  atrib_23  1
     x_23_p63  cap_p63  32
     x_24_p63  atrib_24  1
@@ -10534,13 +10278,9 @@ COLUMNS
     x_B17_18_p64  atrib_B17_18  1
     x_B17_18_p64  cap_p64  55
     x_19_p64  atrib_19  1
-    x_19_p64  cap_p64  62
-    x_20_p64  atrib_20  1
-    x_20_p64  cap_p64  10
-    x_21_p64  atrib_21  1
-    x_21_p64  cap_p64  14
-    x_22_p64  atrib_22  1
-    x_22_p64  cap_p64  10
+    x_19_p64  cap_p64  13
+    x_B20_22_p64  atrib_B20_22  1
+    x_B20_22_p64  cap_p64  83
     x_23_p64  atrib_23  1
     x_23_p64  cap_p64  32
     x_24_p64  atrib_24  1
@@ -10698,13 +10438,9 @@ COLUMNS
     x_B17_18_p65  atrib_B17_18  1
     x_B17_18_p65  cap_p65  55
     x_19_p65  atrib_19  1
-    x_19_p65  cap_p65  62
-    x_20_p65  atrib_20  1
-    x_20_p65  cap_p65  10
-    x_21_p65  atrib_21  1
-    x_21_p65  cap_p65  14
-    x_22_p65  atrib_22  1
-    x_22_p65  cap_p65  10
+    x_19_p65  cap_p65  13
+    x_B20_22_p65  atrib_B20_22  1
+    x_B20_22_p65  cap_p65  83
     x_23_p65  atrib_23  1
     x_23_p65  cap_p65  32
     x_24_p65  atrib_24  1
@@ -10862,13 +10598,9 @@ COLUMNS
     x_B17_18_p66  atrib_B17_18  1
     x_B17_18_p66  cap_p66  55
     x_19_p66  atrib_19  1
-    x_19_p66  cap_p66  62
-    x_20_p66  atrib_20  1
-    x_20_p66  cap_p66  10
-    x_21_p66  atrib_21  1
-    x_21_p66  cap_p66  14
-    x_22_p66  atrib_22  1
-    x_22_p66  cap_p66  10
+    x_19_p66  cap_p66  13
+    x_B20_22_p66  atrib_B20_22  1
+    x_B20_22_p66  cap_p66  83
     x_23_p66  atrib_23  1
     x_23_p66  cap_p66  32
     x_24_p66  atrib_24  1
@@ -11026,13 +10758,9 @@ COLUMNS
     x_B17_18_p67  atrib_B17_18  1
     x_B17_18_p67  cap_p67  55
     x_19_p67  atrib_19  1
-    x_19_p67  cap_p67  62
-    x_20_p67  atrib_20  1
-    x_20_p67  cap_p67  10
-    x_21_p67  atrib_21  1
-    x_21_p67  cap_p67  14
-    x_22_p67  atrib_22  1
-    x_22_p67  cap_p67  10
+    x_19_p67  cap_p67  13
+    x_B20_22_p67  atrib_B20_22  1
+    x_B20_22_p67  cap_p67  83
     x_23_p67  atrib_23  1
     x_23_p67  cap_p67  32
     x_24_p67  atrib_24  1
@@ -11190,13 +10918,9 @@ COLUMNS
     x_B17_18_p68  atrib_B17_18  1
     x_B17_18_p68  cap_p68  55
     x_19_p68  atrib_19  1
-    x_19_p68  cap_p68  62
-    x_20_p68  atrib_20  1
-    x_20_p68  cap_p68  10
-    x_21_p68  atrib_21  1
-    x_21_p68  cap_p68  14
-    x_22_p68  atrib_22  1
-    x_22_p68  cap_p68  10
+    x_19_p68  cap_p68  13
+    x_B20_22_p68  atrib_B20_22  1
+    x_B20_22_p68  cap_p68  83
     x_23_p68  atrib_23  1
     x_23_p68  cap_p68  32
     x_24_p68  atrib_24  1
@@ -11354,13 +11078,9 @@ COLUMNS
     x_B17_18_p69  atrib_B17_18  1
     x_B17_18_p69  cap_p69  55
     x_19_p69  atrib_19  1
-    x_19_p69  cap_p69  62
-    x_20_p69  atrib_20  1
-    x_20_p69  cap_p69  10
-    x_21_p69  atrib_21  1
-    x_21_p69  cap_p69  14
-    x_22_p69  atrib_22  1
-    x_22_p69  cap_p69  10
+    x_19_p69  cap_p69  13
+    x_B20_22_p69  atrib_B20_22  1
+    x_B20_22_p69  cap_p69  83
     x_23_p69  atrib_23  1
     x_23_p69  cap_p69  32
     x_24_p69  atrib_24  1
@@ -11518,13 +11238,9 @@ COLUMNS
     x_B17_18_p70  atrib_B17_18  1
     x_B17_18_p70  cap_p70  55
     x_19_p70  atrib_19  1
-    x_19_p70  cap_p70  62
-    x_20_p70  atrib_20  1
-    x_20_p70  cap_p70  10
-    x_21_p70  atrib_21  1
-    x_21_p70  cap_p70  14
-    x_22_p70  atrib_22  1
-    x_22_p70  cap_p70  10
+    x_19_p70  cap_p70  13
+    x_B20_22_p70  atrib_B20_22  1
+    x_B20_22_p70  cap_p70  83
     x_23_p70  atrib_23  1
     x_23_p70  cap_p70  32
     x_24_p70  atrib_24  1
@@ -11682,13 +11398,9 @@ COLUMNS
     x_B17_18_p71  atrib_B17_18  1
     x_B17_18_p71  cap_p71  55
     x_19_p71  atrib_19  1
-    x_19_p71  cap_p71  62
-    x_20_p71  atrib_20  1
-    x_20_p71  cap_p71  10
-    x_21_p71  atrib_21  1
-    x_21_p71  cap_p71  14
-    x_22_p71  atrib_22  1
-    x_22_p71  cap_p71  10
+    x_19_p71  cap_p71  13
+    x_B20_22_p71  atrib_B20_22  1
+    x_B20_22_p71  cap_p71  83
     x_23_p71  atrib_23  1
     x_23_p71  cap_p71  32
     x_24_p71  atrib_24  1
@@ -11846,13 +11558,9 @@ COLUMNS
     x_B17_18_p72  atrib_B17_18  1
     x_B17_18_p72  cap_p72  55
     x_19_p72  atrib_19  1
-    x_19_p72  cap_p72  62
-    x_20_p72  atrib_20  1
-    x_20_p72  cap_p72  10
-    x_21_p72  atrib_21  1
-    x_21_p72  cap_p72  14
-    x_22_p72  atrib_22  1
-    x_22_p72  cap_p72  10
+    x_19_p72  cap_p72  13
+    x_B20_22_p72  atrib_B20_22  1
+    x_B20_22_p72  cap_p72  83
     x_23_p72  atrib_23  1
     x_23_p72  cap_p72  32
     x_24_p72  atrib_24  1
@@ -12010,13 +11718,9 @@ COLUMNS
     x_B17_18_p73  atrib_B17_18  1
     x_B17_18_p73  cap_p73  55
     x_19_p73  atrib_19  1
-    x_19_p73  cap_p73  62
-    x_20_p73  atrib_20  1
-    x_20_p73  cap_p73  10
-    x_21_p73  atrib_21  1
-    x_21_p73  cap_p73  14
-    x_22_p73  atrib_22  1
-    x_22_p73  cap_p73  10
+    x_19_p73  cap_p73  13
+    x_B20_22_p73  atrib_B20_22  1
+    x_B20_22_p73  cap_p73  83
     x_23_p73  atrib_23  1
     x_23_p73  cap_p73  32
     x_24_p73  atrib_24  1
@@ -12174,13 +11878,9 @@ COLUMNS
     x_B17_18_p74  atrib_B17_18  1
     x_B17_18_p74  cap_p74  55
     x_19_p74  atrib_19  1
-    x_19_p74  cap_p74  62
-    x_20_p74  atrib_20  1
-    x_20_p74  cap_p74  10
-    x_21_p74  atrib_21  1
-    x_21_p74  cap_p74  14
-    x_22_p74  atrib_22  1
-    x_22_p74  cap_p74  10
+    x_19_p74  cap_p74  13
+    x_B20_22_p74  atrib_B20_22  1
+    x_B20_22_p74  cap_p74  83
     x_23_p74  atrib_23  1
     x_23_p74  cap_p74  32
     x_24_p74  atrib_24  1
@@ -12338,13 +12038,9 @@ COLUMNS
     x_B17_18_p75  atrib_B17_18  1
     x_B17_18_p75  cap_p75  55
     x_19_p75  atrib_19  1
-    x_19_p75  cap_p75  62
-    x_20_p75  atrib_20  1
-    x_20_p75  cap_p75  10
-    x_21_p75  atrib_21  1
-    x_21_p75  cap_p75  14
-    x_22_p75  atrib_22  1
-    x_22_p75  cap_p75  10
+    x_19_p75  cap_p75  13
+    x_B20_22_p75  atrib_B20_22  1
+    x_B20_22_p75  cap_p75  83
     x_23_p75  atrib_23  1
     x_23_p75  cap_p75  32
     x_24_p75  atrib_24  1
@@ -12502,13 +12198,9 @@ COLUMNS
     x_B17_18_p76  atrib_B17_18  1
     x_B17_18_p76  cap_p76  55
     x_19_p76  atrib_19  1
-    x_19_p76  cap_p76  62
-    x_20_p76  atrib_20  1
-    x_20_p76  cap_p76  10
-    x_21_p76  atrib_21  1
-    x_21_p76  cap_p76  14
-    x_22_p76  atrib_22  1
-    x_22_p76  cap_p76  10
+    x_19_p76  cap_p76  13
+    x_B20_22_p76  atrib_B20_22  1
+    x_B20_22_p76  cap_p76  83
     x_23_p76  atrib_23  1
     x_23_p76  cap_p76  32
     x_24_p76  atrib_24  1
@@ -12666,13 +12358,9 @@ COLUMNS
     x_B17_18_p77  atrib_B17_18  1
     x_B17_18_p77  cap_p77  55
     x_19_p77  atrib_19  1
-    x_19_p77  cap_p77  62
-    x_20_p77  atrib_20  1
-    x_20_p77  cap_p77  10
-    x_21_p77  atrib_21  1
-    x_21_p77  cap_p77  14
-    x_22_p77  atrib_22  1
-    x_22_p77  cap_p77  10
+    x_19_p77  cap_p77  13
+    x_B20_22_p77  atrib_B20_22  1
+    x_B20_22_p77  cap_p77  83
     x_23_p77  atrib_23  1
     x_23_p77  cap_p77  32
     x_24_p77  atrib_24  1
@@ -12830,13 +12518,9 @@ COLUMNS
     x_B17_18_p78  atrib_B17_18  1
     x_B17_18_p78  cap_p78  55
     x_19_p78  atrib_19  1
-    x_19_p78  cap_p78  62
-    x_20_p78  atrib_20  1
-    x_20_p78  cap_p78  10
-    x_21_p78  atrib_21  1
-    x_21_p78  cap_p78  14
-    x_22_p78  atrib_22  1
-    x_22_p78  cap_p78  10
+    x_19_p78  cap_p78  13
+    x_B20_22_p78  atrib_B20_22  1
+    x_B20_22_p78  cap_p78  83
     x_23_p78  atrib_23  1
     x_23_p78  cap_p78  32
     x_24_p78  atrib_24  1
@@ -12994,13 +12678,9 @@ COLUMNS
     x_B17_18_p79  atrib_B17_18  1
     x_B17_18_p79  cap_p79  55
     x_19_p79  atrib_19  1
-    x_19_p79  cap_p79  62
-    x_20_p79  atrib_20  1
-    x_20_p79  cap_p79  10
-    x_21_p79  atrib_21  1
-    x_21_p79  cap_p79  14
-    x_22_p79  atrib_22  1
-    x_22_p79  cap_p79  10
+    x_19_p79  cap_p79  13
+    x_B20_22_p79  atrib_B20_22  1
+    x_B20_22_p79  cap_p79  83
     x_23_p79  atrib_23  1
     x_23_p79  cap_p79  32
     x_24_p79  atrib_24  1
@@ -13158,13 +12838,9 @@ COLUMNS
     x_B17_18_p80  atrib_B17_18  1
     x_B17_18_p80  cap_p80  55
     x_19_p80  atrib_19  1
-    x_19_p80  cap_p80  62
-    x_20_p80  atrib_20  1
-    x_20_p80  cap_p80  10
-    x_21_p80  atrib_21  1
-    x_21_p80  cap_p80  14
-    x_22_p80  atrib_22  1
-    x_22_p80  cap_p80  10
+    x_19_p80  cap_p80  13
+    x_B20_22_p80  atrib_B20_22  1
+    x_B20_22_p80  cap_p80  83
     x_23_p80  atrib_23  1
     x_23_p80  cap_p80  32
     x_24_p80  atrib_24  1
@@ -13287,334 +12963,6 @@ COLUMNS
     x_89_p80  cap_p80  43
     x_90_p80  atrib_90  1
     x_90_p80  cap_p80  33
-    x_01_p81  atrib_01  1
-    x_01_p81  cap_p81  60
-    x_02_p81  atrib_02  1
-    x_02_p81  cap_p81  39
-    x_03_p81  atrib_03  1
-    x_03_p81  cap_p81  21
-    x_04_p81  atrib_04  1
-    x_04_p81  cap_p81  22
-    x_05_p81  atrib_05  1
-    x_05_p81  cap_p81  50
-    x_06_p81  atrib_06  1
-    x_06_p81  cap_p81  44
-    x_07_p81  atrib_07  1
-    x_07_p81  cap_p81  34
-    x_08_p81  atrib_08  1
-    x_08_p81  cap_p81  47
-    x_09_p81  atrib_09  1
-    x_09_p81  cap_p81  31
-    x_10_p81  atrib_10  1
-    x_10_p81  cap_p81  34
-    x_11_p81  atrib_11  1
-    x_11_p81  cap_p81  27
-    x_12_p81  atrib_12  1
-    x_12_p81  cap_p81  35
-    x_13_p81  atrib_13  1
-    x_13_p81  cap_p81  33
-    x_14_p81  atrib_14  1
-    x_14_p81  cap_p81  43
-    x_15_p81  atrib_15  1
-    x_15_p81  cap_p81  23
-    x_16_p81  atrib_16  1
-    x_16_p81  cap_p81  31
-    x_B17_18_p81  atrib_B17_18  1
-    x_B17_18_p81  cap_p81  55
-    x_19_p81  atrib_19  1
-    x_19_p81  cap_p81  62
-    x_20_p81  atrib_20  1
-    x_20_p81  cap_p81  10
-    x_21_p81  atrib_21  1
-    x_21_p81  cap_p81  14
-    x_22_p81  atrib_22  1
-    x_22_p81  cap_p81  10
-    x_23_p81  atrib_23  1
-    x_23_p81  cap_p81  32
-    x_24_p81  atrib_24  1
-    x_24_p81  cap_p81  35
-    x_B25_26_p81  atrib_B25_26  1
-    x_B25_26_p81  cap_p81  46
-    x_27_p81  atrib_27  1
-    x_27_p81  cap_p81  34
-    x_B28_29_p81  atrib_B28_29  1
-    x_B28_29_p81  cap_p81  32
-    x_30_p81  atrib_30  1
-    x_30_p81  cap_p81  31
-    x_31_p81  atrib_31  1
-    x_31_p81  cap_p81  44
-    x_32_p81  atrib_32  1
-    x_32_p81  cap_p81  13
-    x_33_p81  atrib_33  1
-    x_33_p81  cap_p81  41
-    x_34_p81  atrib_34  1
-    x_34_p81  cap_p81  15
-    x_35_p81  atrib_35  1
-    x_35_p81  cap_p81  13
-    x_36_p81  atrib_36  1
-    x_36_p81  cap_p81  17
-    x_37_p81  atrib_37  1
-    x_37_p81  cap_p81  32
-    x_38_p81  atrib_38  1
-    x_38_p81  cap_p81  12
-    x_39_p81  atrib_39  1
-    x_39_p81  cap_p81  45
-    x_40_p81  atrib_40  1
-    x_40_p81  cap_p81  30
-    x_41_p81  atrib_41  1
-    x_41_p81  cap_p81  32
-    x_B42_44_p81  atrib_B42_44  1
-    x_B42_44_p81  cap_p81  81
-    x_B45_47_p81  atrib_B45_47  1
-    x_B45_47_p81  cap_p81  76
-    x_48_p81  atrib_48  1
-    x_48_p81  cap_p81  21
-    x_49_p81  atrib_49  1
-    x_49_p81  cap_p81  29
-    x_50_p81  atrib_50  1
-    x_50_p81  cap_p81  17
-    x_51_p81  atrib_51  1
-    x_51_p81  cap_p81  18
-    x_52_p81  atrib_52  1
-    x_52_p81  cap_p81  34
-    x_53_p81  atrib_53  1
-    x_53_p81  cap_p81  21
-    x_54_p81  atrib_54  1
-    x_54_p81  cap_p81  31
-    x_55_p81  atrib_55  1
-    x_55_p81  cap_p81  23
-    x_56_p81  atrib_56  1
-    x_56_p81  cap_p81  40
-    x_57_p81  atrib_57  1
-    x_57_p81  cap_p81  20
-    x_58_p81  atrib_58  1
-    x_58_p81  cap_p81  36
-    x_59_p81  atrib_59  1
-    x_59_p81  cap_p81  15
-    x_60_p81  atrib_60  1
-    x_60_p81  cap_p81  45
-    x_61_p81  atrib_61  1
-    x_61_p81  cap_p81  57
-    x_62_p81  atrib_62  1
-    x_62_p81  cap_p81  62
-    x_63_p81  atrib_63  1
-    x_63_p81  cap_p81  38
-    x_64_p81  atrib_64  1
-    x_64_p81  cap_p81  35
-    x_65_p81  atrib_65  1
-    x_65_p81  cap_p81  40
-    x_66_p81  atrib_66  1
-    x_66_p81  cap_p81  50
-    x_67_p81  atrib_67  1
-    x_67_p81  cap_p81  37
-    x_68_p81  atrib_68  1
-    x_68_p81  cap_p81  37
-    x_69_p81  atrib_69  1
-    x_69_p81  cap_p81  57
-    x_B70_71_p81  atrib_B70_71  1
-    x_B70_71_p81  cap_p81  32
-    x_72_p81  atrib_72  1
-    x_72_p81  cap_p81  26
-    x_73_p81  atrib_73  1
-    x_73_p81  cap_p81  55
-    x_74_p81  atrib_74  1
-    x_74_p81  cap_p81  18
-    x_75_p81  atrib_75  1
-    x_75_p81  cap_p81  43
-    x_76_p81  atrib_76  1
-    x_76_p81  cap_p81  38
-    x_77_p81  atrib_77  1
-    x_77_p81  cap_p81  14
-    x_78_p81  atrib_78  1
-    x_78_p81  cap_p81  32
-    x_79_p81  atrib_79  1
-    x_79_p81  cap_p81  23
-    x_80_p81  atrib_80  1
-    x_80_p81  cap_p81  38
-    x_81_p81  atrib_81  1
-    x_81_p81  cap_p81  35
-    x_82_p81  atrib_82  1
-    x_82_p81  cap_p81  17
-    x_83_p81  atrib_83  1
-    x_83_p81  cap_p81  15
-    x_84_p81  atrib_84  1
-    x_84_p81  cap_p81  19
-    x_85_p81  atrib_85  1
-    x_85_p81  cap_p81  43
-    x_86_p81  atrib_86  1
-    x_86_p81  cap_p81  26
-    x_87_p81  atrib_87  1
-    x_87_p81  cap_p81  34
-    x_88_p81  atrib_88  1
-    x_88_p81  cap_p81  48
-    x_89_p81  atrib_89  1
-    x_89_p81  cap_p81  43
-    x_90_p81  atrib_90  1
-    x_90_p81  cap_p81  33
-    x_01_p82  atrib_01  1
-    x_01_p82  cap_p82  60
-    x_02_p82  atrib_02  1
-    x_02_p82  cap_p82  39
-    x_03_p82  atrib_03  1
-    x_03_p82  cap_p82  21
-    x_04_p82  atrib_04  1
-    x_04_p82  cap_p82  22
-    x_05_p82  atrib_05  1
-    x_05_p82  cap_p82  50
-    x_06_p82  atrib_06  1
-    x_06_p82  cap_p82  44
-    x_07_p82  atrib_07  1
-    x_07_p82  cap_p82  34
-    x_08_p82  atrib_08  1
-    x_08_p82  cap_p82  47
-    x_09_p82  atrib_09  1
-    x_09_p82  cap_p82  31
-    x_10_p82  atrib_10  1
-    x_10_p82  cap_p82  34
-    x_11_p82  atrib_11  1
-    x_11_p82  cap_p82  27
-    x_12_p82  atrib_12  1
-    x_12_p82  cap_p82  35
-    x_13_p82  atrib_13  1
-    x_13_p82  cap_p82  33
-    x_14_p82  atrib_14  1
-    x_14_p82  cap_p82  43
-    x_15_p82  atrib_15  1
-    x_15_p82  cap_p82  23
-    x_16_p82  atrib_16  1
-    x_16_p82  cap_p82  31
-    x_B17_18_p82  atrib_B17_18  1
-    x_B17_18_p82  cap_p82  55
-    x_19_p82  atrib_19  1
-    x_19_p82  cap_p82  62
-    x_20_p82  atrib_20  1
-    x_20_p82  cap_p82  10
-    x_21_p82  atrib_21  1
-    x_21_p82  cap_p82  14
-    x_22_p82  atrib_22  1
-    x_22_p82  cap_p82  10
-    x_23_p82  atrib_23  1
-    x_23_p82  cap_p82  32
-    x_24_p82  atrib_24  1
-    x_24_p82  cap_p82  35
-    x_B25_26_p82  atrib_B25_26  1
-    x_B25_26_p82  cap_p82  46
-    x_27_p82  atrib_27  1
-    x_27_p82  cap_p82  34
-    x_B28_29_p82  atrib_B28_29  1
-    x_B28_29_p82  cap_p82  32
-    x_30_p82  atrib_30  1
-    x_30_p82  cap_p82  31
-    x_31_p82  atrib_31  1
-    x_31_p82  cap_p82  44
-    x_32_p82  atrib_32  1
-    x_32_p82  cap_p82  13
-    x_33_p82  atrib_33  1
-    x_33_p82  cap_p82  41
-    x_34_p82  atrib_34  1
-    x_34_p82  cap_p82  15
-    x_35_p82  atrib_35  1
-    x_35_p82  cap_p82  13
-    x_36_p82  atrib_36  1
-    x_36_p82  cap_p82  17
-    x_37_p82  atrib_37  1
-    x_37_p82  cap_p82  32
-    x_38_p82  atrib_38  1
-    x_38_p82  cap_p82  12
-    x_39_p82  atrib_39  1
-    x_39_p82  cap_p82  45
-    x_40_p82  atrib_40  1
-    x_40_p82  cap_p82  30
-    x_41_p82  atrib_41  1
-    x_41_p82  cap_p82  32
-    x_B42_44_p82  atrib_B42_44  1
-    x_B42_44_p82  cap_p82  81
-    x_B45_47_p82  atrib_B45_47  1
-    x_B45_47_p82  cap_p82  76
-    x_48_p82  atrib_48  1
-    x_48_p82  cap_p82  21
-    x_49_p82  atrib_49  1
-    x_49_p82  cap_p82  29
-    x_50_p82  atrib_50  1
-    x_50_p82  cap_p82  17
-    x_51_p82  atrib_51  1
-    x_51_p82  cap_p82  18
-    x_52_p82  atrib_52  1
-    x_52_p82  cap_p82  34
-    x_53_p82  atrib_53  1
-    x_53_p82  cap_p82  21
-    x_54_p82  atrib_54  1
-    x_54_p82  cap_p82  31
-    x_55_p82  atrib_55  1
-    x_55_p82  cap_p82  23
-    x_56_p82  atrib_56  1
-    x_56_p82  cap_p82  40
-    x_57_p82  atrib_57  1
-    x_57_p82  cap_p82  20
-    x_58_p82  atrib_58  1
-    x_58_p82  cap_p82  36
-    x_59_p82  atrib_59  1
-    x_59_p82  cap_p82  15
-    x_60_p82  atrib_60  1
-    x_60_p82  cap_p82  45
-    x_61_p82  atrib_61  1
-    x_61_p82  cap_p82  57
-    x_62_p82  atrib_62  1
-    x_62_p82  cap_p82  62
-    x_63_p82  atrib_63  1
-    x_63_p82  cap_p82  38
-    x_64_p82  atrib_64  1
-    x_64_p82  cap_p82  35
-    x_65_p82  atrib_65  1
-    x_65_p82  cap_p82  40
-    x_66_p82  atrib_66  1
-    x_66_p82  cap_p82  50
-    x_67_p82  atrib_67  1
-    x_67_p82  cap_p82  37
-    x_68_p82  atrib_68  1
-    x_68_p82  cap_p82  37
-    x_69_p82  atrib_69  1
-    x_69_p82  cap_p82  57
-    x_B70_71_p82  atrib_B70_71  1
-    x_B70_71_p82  cap_p82  32
-    x_72_p82  atrib_72  1
-    x_72_p82  cap_p82  26
-    x_73_p82  atrib_73  1
-    x_73_p82  cap_p82  55
-    x_74_p82  atrib_74  1
-    x_74_p82  cap_p82  18
-    x_75_p82  atrib_75  1
-    x_75_p82  cap_p82  43
-    x_76_p82  atrib_76  1
-    x_76_p82  cap_p82  38
-    x_77_p82  atrib_77  1
-    x_77_p82  cap_p82  14
-    x_78_p82  atrib_78  1
-    x_78_p82  cap_p82  32
-    x_79_p82  atrib_79  1
-    x_79_p82  cap_p82  23
-    x_80_p82  atrib_80  1
-    x_80_p82  cap_p82  38
-    x_81_p82  atrib_81  1
-    x_81_p82  cap_p82  35
-    x_82_p82  atrib_82  1
-    x_82_p82  cap_p82  17
-    x_83_p82  atrib_83  1
-    x_83_p82  cap_p82  15
-    x_84_p82  atrib_84  1
-    x_84_p82  cap_p82  19
-    x_85_p82  atrib_85  1
-    x_85_p82  cap_p82  43
-    x_86_p82  atrib_86  1
-    x_86_p82  cap_p82  26
-    x_87_p82  atrib_87  1
-    x_87_p82  cap_p82  34
-    x_88_p82  atrib_88  1
-    x_88_p82  cap_p82  48
-    x_89_p82  atrib_89  1
-    x_89_p82  cap_p82  43
-    x_90_p82  atrib_90  1
-    x_90_p82  cap_p82  33
     y_p1  obj  1
     y_p1  cap_p1  -125
     y_p2  obj  1
@@ -13775,10 +13123,6 @@ COLUMNS
     y_p79  cap_p79  -125
     y_p80  obj  1
     y_p80  cap_p80  -125
-    y_p81  obj  1
-    y_p81  cap_p81  -125
-    y_p82  obj  1
-    y_p82  cap_p82  -125
     MARKER                 'MARKER'                 'INTEND'
 RHS
     RHS  atrib_01  1
@@ -13799,9 +13143,7 @@ RHS
     RHS  atrib_16  1
     RHS  atrib_B17_18  1
     RHS  atrib_19  1
-    RHS  atrib_20  1
-    RHS  atrib_21  1
-    RHS  atrib_22  1
+    RHS  atrib_B20_22  1
     RHS  atrib_23  1
     RHS  atrib_24  1
     RHS  atrib_B25_26  1
@@ -13882,9 +13224,7 @@ BOUNDS
  BV BOUND  x_16_p1
  BV BOUND  x_B17_18_p1
  BV BOUND  x_19_p1
- BV BOUND  x_20_p1
- BV BOUND  x_21_p1
- BV BOUND  x_22_p1
+ BV BOUND  x_B20_22_p1
  BV BOUND  x_23_p1
  BV BOUND  x_24_p1
  BV BOUND  x_B25_26_p1
@@ -13964,9 +13304,7 @@ BOUNDS
  BV BOUND  x_16_p2
  BV BOUND  x_B17_18_p2
  BV BOUND  x_19_p2
- BV BOUND  x_20_p2
- BV BOUND  x_21_p2
- BV BOUND  x_22_p2
+ BV BOUND  x_B20_22_p2
  BV BOUND  x_23_p2
  BV BOUND  x_24_p2
  BV BOUND  x_B25_26_p2
@@ -14046,9 +13384,7 @@ BOUNDS
  BV BOUND  x_16_p3
  BV BOUND  x_B17_18_p3
  BV BOUND  x_19_p3
- BV BOUND  x_20_p3
- BV BOUND  x_21_p3
- BV BOUND  x_22_p3
+ BV BOUND  x_B20_22_p3
  BV BOUND  x_23_p3
  BV BOUND  x_24_p3
  BV BOUND  x_B25_26_p3
@@ -14128,9 +13464,7 @@ BOUNDS
  BV BOUND  x_16_p4
  BV BOUND  x_B17_18_p4
  BV BOUND  x_19_p4
- BV BOUND  x_20_p4
- BV BOUND  x_21_p4
- BV BOUND  x_22_p4
+ BV BOUND  x_B20_22_p4
  BV BOUND  x_23_p4
  BV BOUND  x_24_p4
  BV BOUND  x_B25_26_p4
@@ -14210,9 +13544,7 @@ BOUNDS
  BV BOUND  x_16_p5
  BV BOUND  x_B17_18_p5
  BV BOUND  x_19_p5
- BV BOUND  x_20_p5
- BV BOUND  x_21_p5
- BV BOUND  x_22_p5
+ BV BOUND  x_B20_22_p5
  BV BOUND  x_23_p5
  BV BOUND  x_24_p5
  BV BOUND  x_B25_26_p5
@@ -14292,9 +13624,7 @@ BOUNDS
  BV BOUND  x_16_p6
  BV BOUND  x_B17_18_p6
  BV BOUND  x_19_p6
- BV BOUND  x_20_p6
- BV BOUND  x_21_p6
- BV BOUND  x_22_p6
+ BV BOUND  x_B20_22_p6
  BV BOUND  x_23_p6
  BV BOUND  x_24_p6
  BV BOUND  x_B25_26_p6
@@ -14374,9 +13704,7 @@ BOUNDS
  BV BOUND  x_16_p7
  BV BOUND  x_B17_18_p7
  BV BOUND  x_19_p7
- BV BOUND  x_20_p7
- BV BOUND  x_21_p7
- BV BOUND  x_22_p7
+ BV BOUND  x_B20_22_p7
  BV BOUND  x_23_p7
  BV BOUND  x_24_p7
  BV BOUND  x_B25_26_p7
@@ -14456,9 +13784,7 @@ BOUNDS
  BV BOUND  x_16_p8
  BV BOUND  x_B17_18_p8
  BV BOUND  x_19_p8
- BV BOUND  x_20_p8
- BV BOUND  x_21_p8
- BV BOUND  x_22_p8
+ BV BOUND  x_B20_22_p8
  BV BOUND  x_23_p8
  BV BOUND  x_24_p8
  BV BOUND  x_B25_26_p8
@@ -14538,9 +13864,7 @@ BOUNDS
  BV BOUND  x_16_p9
  BV BOUND  x_B17_18_p9
  BV BOUND  x_19_p9
- BV BOUND  x_20_p9
- BV BOUND  x_21_p9
- BV BOUND  x_22_p9
+ BV BOUND  x_B20_22_p9
  BV BOUND  x_23_p9
  BV BOUND  x_24_p9
  BV BOUND  x_B25_26_p9
@@ -14620,9 +13944,7 @@ BOUNDS
  BV BOUND  x_16_p10
  BV BOUND  x_B17_18_p10
  BV BOUND  x_19_p10
- BV BOUND  x_20_p10
- BV BOUND  x_21_p10
- BV BOUND  x_22_p10
+ BV BOUND  x_B20_22_p10
  BV BOUND  x_23_p10
  BV BOUND  x_24_p10
  BV BOUND  x_B25_26_p10
@@ -14702,9 +14024,7 @@ BOUNDS
  BV BOUND  x_16_p11
  BV BOUND  x_B17_18_p11
  BV BOUND  x_19_p11
- BV BOUND  x_20_p11
- BV BOUND  x_21_p11
- BV BOUND  x_22_p11
+ BV BOUND  x_B20_22_p11
  BV BOUND  x_23_p11
  BV BOUND  x_24_p11
  BV BOUND  x_B25_26_p11
@@ -14784,9 +14104,7 @@ BOUNDS
  BV BOUND  x_16_p12
  BV BOUND  x_B17_18_p12
  BV BOUND  x_19_p12
- BV BOUND  x_20_p12
- BV BOUND  x_21_p12
- BV BOUND  x_22_p12
+ BV BOUND  x_B20_22_p12
  BV BOUND  x_23_p12
  BV BOUND  x_24_p12
  BV BOUND  x_B25_26_p12
@@ -14866,9 +14184,7 @@ BOUNDS
  BV BOUND  x_16_p13
  BV BOUND  x_B17_18_p13
  BV BOUND  x_19_p13
- BV BOUND  x_20_p13
- BV BOUND  x_21_p13
- BV BOUND  x_22_p13
+ BV BOUND  x_B20_22_p13
  BV BOUND  x_23_p13
  BV BOUND  x_24_p13
  BV BOUND  x_B25_26_p13
@@ -14948,9 +14264,7 @@ BOUNDS
  BV BOUND  x_16_p14
  BV BOUND  x_B17_18_p14
  BV BOUND  x_19_p14
- BV BOUND  x_20_p14
- BV BOUND  x_21_p14
- BV BOUND  x_22_p14
+ BV BOUND  x_B20_22_p14
  BV BOUND  x_23_p14
  BV BOUND  x_24_p14
  BV BOUND  x_B25_26_p14
@@ -15030,9 +14344,7 @@ BOUNDS
  BV BOUND  x_16_p15
  BV BOUND  x_B17_18_p15
  BV BOUND  x_19_p15
- BV BOUND  x_20_p15
- BV BOUND  x_21_p15
- BV BOUND  x_22_p15
+ BV BOUND  x_B20_22_p15
  BV BOUND  x_23_p15
  BV BOUND  x_24_p15
  BV BOUND  x_B25_26_p15
@@ -15112,9 +14424,7 @@ BOUNDS
  BV BOUND  x_16_p16
  BV BOUND  x_B17_18_p16
  BV BOUND  x_19_p16
- BV BOUND  x_20_p16
- BV BOUND  x_21_p16
- BV BOUND  x_22_p16
+ BV BOUND  x_B20_22_p16
  BV BOUND  x_23_p16
  BV BOUND  x_24_p16
  BV BOUND  x_B25_26_p16
@@ -15194,9 +14504,7 @@ BOUNDS
  BV BOUND  x_16_p17
  BV BOUND  x_B17_18_p17
  BV BOUND  x_19_p17
- BV BOUND  x_20_p17
- BV BOUND  x_21_p17
- BV BOUND  x_22_p17
+ BV BOUND  x_B20_22_p17
  BV BOUND  x_23_p17
  BV BOUND  x_24_p17
  BV BOUND  x_B25_26_p17
@@ -15276,9 +14584,7 @@ BOUNDS
  BV BOUND  x_16_p18
  BV BOUND  x_B17_18_p18
  BV BOUND  x_19_p18
- BV BOUND  x_20_p18
- BV BOUND  x_21_p18
- BV BOUND  x_22_p18
+ BV BOUND  x_B20_22_p18
  BV BOUND  x_23_p18
  BV BOUND  x_24_p18
  BV BOUND  x_B25_26_p18
@@ -15358,9 +14664,7 @@ BOUNDS
  BV BOUND  x_16_p19
  BV BOUND  x_B17_18_p19
  BV BOUND  x_19_p19
- BV BOUND  x_20_p19
- BV BOUND  x_21_p19
- BV BOUND  x_22_p19
+ BV BOUND  x_B20_22_p19
  BV BOUND  x_23_p19
  BV BOUND  x_24_p19
  BV BOUND  x_B25_26_p19
@@ -15440,9 +14744,7 @@ BOUNDS
  BV BOUND  x_16_p20
  BV BOUND  x_B17_18_p20
  BV BOUND  x_19_p20
- BV BOUND  x_20_p20
- BV BOUND  x_21_p20
- BV BOUND  x_22_p20
+ BV BOUND  x_B20_22_p20
  BV BOUND  x_23_p20
  BV BOUND  x_24_p20
  BV BOUND  x_B25_26_p20
@@ -15522,9 +14824,7 @@ BOUNDS
  BV BOUND  x_16_p21
  BV BOUND  x_B17_18_p21
  BV BOUND  x_19_p21
- BV BOUND  x_20_p21
- BV BOUND  x_21_p21
- BV BOUND  x_22_p21
+ BV BOUND  x_B20_22_p21
  BV BOUND  x_23_p21
  BV BOUND  x_24_p21
  BV BOUND  x_B25_26_p21
@@ -15604,9 +14904,7 @@ BOUNDS
  BV BOUND  x_16_p22
  BV BOUND  x_B17_18_p22
  BV BOUND  x_19_p22
- BV BOUND  x_20_p22
- BV BOUND  x_21_p22
- BV BOUND  x_22_p22
+ BV BOUND  x_B20_22_p22
  BV BOUND  x_23_p22
  BV BOUND  x_24_p22
  BV BOUND  x_B25_26_p22
@@ -15686,9 +14984,7 @@ BOUNDS
  BV BOUND  x_16_p23
  BV BOUND  x_B17_18_p23
  BV BOUND  x_19_p23
- BV BOUND  x_20_p23
- BV BOUND  x_21_p23
- BV BOUND  x_22_p23
+ BV BOUND  x_B20_22_p23
  BV BOUND  x_23_p23
  BV BOUND  x_24_p23
  BV BOUND  x_B25_26_p23
@@ -15768,9 +15064,7 @@ BOUNDS
  BV BOUND  x_16_p24
  BV BOUND  x_B17_18_p24
  BV BOUND  x_19_p24
- BV BOUND  x_20_p24
- BV BOUND  x_21_p24
- BV BOUND  x_22_p24
+ BV BOUND  x_B20_22_p24
  BV BOUND  x_23_p24
  BV BOUND  x_24_p24
  BV BOUND  x_B25_26_p24
@@ -15850,9 +15144,7 @@ BOUNDS
  BV BOUND  x_16_p25
  BV BOUND  x_B17_18_p25
  BV BOUND  x_19_p25
- BV BOUND  x_20_p25
- BV BOUND  x_21_p25
- BV BOUND  x_22_p25
+ BV BOUND  x_B20_22_p25
  BV BOUND  x_23_p25
  BV BOUND  x_24_p25
  BV BOUND  x_B25_26_p25
@@ -15932,9 +15224,7 @@ BOUNDS
  BV BOUND  x_16_p26
  BV BOUND  x_B17_18_p26
  BV BOUND  x_19_p26
- BV BOUND  x_20_p26
- BV BOUND  x_21_p26
- BV BOUND  x_22_p26
+ BV BOUND  x_B20_22_p26
  BV BOUND  x_23_p26
  BV BOUND  x_24_p26
  BV BOUND  x_B25_26_p26
@@ -16014,9 +15304,7 @@ BOUNDS
  BV BOUND  x_16_p27
  BV BOUND  x_B17_18_p27
  BV BOUND  x_19_p27
- BV BOUND  x_20_p27
- BV BOUND  x_21_p27
- BV BOUND  x_22_p27
+ BV BOUND  x_B20_22_p27
  BV BOUND  x_23_p27
  BV BOUND  x_24_p27
  BV BOUND  x_B25_26_p27
@@ -16096,9 +15384,7 @@ BOUNDS
  BV BOUND  x_16_p28
  BV BOUND  x_B17_18_p28
  BV BOUND  x_19_p28
- BV BOUND  x_20_p28
- BV BOUND  x_21_p28
- BV BOUND  x_22_p28
+ BV BOUND  x_B20_22_p28
  BV BOUND  x_23_p28
  BV BOUND  x_24_p28
  BV BOUND  x_B25_26_p28
@@ -16178,9 +15464,7 @@ BOUNDS
  BV BOUND  x_16_p29
  BV BOUND  x_B17_18_p29
  BV BOUND  x_19_p29
- BV BOUND  x_20_p29
- BV BOUND  x_21_p29
- BV BOUND  x_22_p29
+ BV BOUND  x_B20_22_p29
  BV BOUND  x_23_p29
  BV BOUND  x_24_p29
  BV BOUND  x_B25_26_p29
@@ -16260,9 +15544,7 @@ BOUNDS
  BV BOUND  x_16_p30
  BV BOUND  x_B17_18_p30
  BV BOUND  x_19_p30
- BV BOUND  x_20_p30
- BV BOUND  x_21_p30
- BV BOUND  x_22_p30
+ BV BOUND  x_B20_22_p30
  BV BOUND  x_23_p30
  BV BOUND  x_24_p30
  BV BOUND  x_B25_26_p30
@@ -16342,9 +15624,7 @@ BOUNDS
  BV BOUND  x_16_p31
  BV BOUND  x_B17_18_p31
  BV BOUND  x_19_p31
- BV BOUND  x_20_p31
- BV BOUND  x_21_p31
- BV BOUND  x_22_p31
+ BV BOUND  x_B20_22_p31
  BV BOUND  x_23_p31
  BV BOUND  x_24_p31
  BV BOUND  x_B25_26_p31
@@ -16424,9 +15704,7 @@ BOUNDS
  BV BOUND  x_16_p32
  BV BOUND  x_B17_18_p32
  BV BOUND  x_19_p32
- BV BOUND  x_20_p32
- BV BOUND  x_21_p32
- BV BOUND  x_22_p32
+ BV BOUND  x_B20_22_p32
  BV BOUND  x_23_p32
  BV BOUND  x_24_p32
  BV BOUND  x_B25_26_p32
@@ -16506,9 +15784,7 @@ BOUNDS
  BV BOUND  x_16_p33
  BV BOUND  x_B17_18_p33
  BV BOUND  x_19_p33
- BV BOUND  x_20_p33
- BV BOUND  x_21_p33
- BV BOUND  x_22_p33
+ BV BOUND  x_B20_22_p33
  BV BOUND  x_23_p33
  BV BOUND  x_24_p33
  BV BOUND  x_B25_26_p33
@@ -16588,9 +15864,7 @@ BOUNDS
  BV BOUND  x_16_p34
  BV BOUND  x_B17_18_p34
  BV BOUND  x_19_p34
- BV BOUND  x_20_p34
- BV BOUND  x_21_p34
- BV BOUND  x_22_p34
+ BV BOUND  x_B20_22_p34
  BV BOUND  x_23_p34
  BV BOUND  x_24_p34
  BV BOUND  x_B25_26_p34
@@ -16670,9 +15944,7 @@ BOUNDS
  BV BOUND  x_16_p35
  BV BOUND  x_B17_18_p35
  BV BOUND  x_19_p35
- BV BOUND  x_20_p35
- BV BOUND  x_21_p35
- BV BOUND  x_22_p35
+ BV BOUND  x_B20_22_p35
  BV BOUND  x_23_p35
  BV BOUND  x_24_p35
  BV BOUND  x_B25_26_p35
@@ -16752,9 +16024,7 @@ BOUNDS
  BV BOUND  x_16_p36
  BV BOUND  x_B17_18_p36
  BV BOUND  x_19_p36
- BV BOUND  x_20_p36
- BV BOUND  x_21_p36
- BV BOUND  x_22_p36
+ BV BOUND  x_B20_22_p36
  BV BOUND  x_23_p36
  BV BOUND  x_24_p36
  BV BOUND  x_B25_26_p36
@@ -16834,9 +16104,7 @@ BOUNDS
  BV BOUND  x_16_p37
  BV BOUND  x_B17_18_p37
  BV BOUND  x_19_p37
- BV BOUND  x_20_p37
- BV BOUND  x_21_p37
- BV BOUND  x_22_p37
+ BV BOUND  x_B20_22_p37
  BV BOUND  x_23_p37
  BV BOUND  x_24_p37
  BV BOUND  x_B25_26_p37
@@ -16916,9 +16184,7 @@ BOUNDS
  BV BOUND  x_16_p38
  BV BOUND  x_B17_18_p38
  BV BOUND  x_19_p38
- BV BOUND  x_20_p38
- BV BOUND  x_21_p38
- BV BOUND  x_22_p38
+ BV BOUND  x_B20_22_p38
  BV BOUND  x_23_p38
  BV BOUND  x_24_p38
  BV BOUND  x_B25_26_p38
@@ -16998,9 +16264,7 @@ BOUNDS
  BV BOUND  x_16_p39
  BV BOUND  x_B17_18_p39
  BV BOUND  x_19_p39
- BV BOUND  x_20_p39
- BV BOUND  x_21_p39
- BV BOUND  x_22_p39
+ BV BOUND  x_B20_22_p39
  BV BOUND  x_23_p39
  BV BOUND  x_24_p39
  BV BOUND  x_B25_26_p39
@@ -17080,9 +16344,7 @@ BOUNDS
  BV BOUND  x_16_p40
  BV BOUND  x_B17_18_p40
  BV BOUND  x_19_p40
- BV BOUND  x_20_p40
- BV BOUND  x_21_p40
- BV BOUND  x_22_p40
+ BV BOUND  x_B20_22_p40
  BV BOUND  x_23_p40
  BV BOUND  x_24_p40
  BV BOUND  x_B25_26_p40
@@ -17162,9 +16424,7 @@ BOUNDS
  BV BOUND  x_16_p41
  BV BOUND  x_B17_18_p41
  BV BOUND  x_19_p41
- BV BOUND  x_20_p41
- BV BOUND  x_21_p41
- BV BOUND  x_22_p41
+ BV BOUND  x_B20_22_p41
  BV BOUND  x_23_p41
  BV BOUND  x_24_p41
  BV BOUND  x_B25_26_p41
@@ -17244,9 +16504,7 @@ BOUNDS
  BV BOUND  x_16_p42
  BV BOUND  x_B17_18_p42
  BV BOUND  x_19_p42
- BV BOUND  x_20_p42
- BV BOUND  x_21_p42
- BV BOUND  x_22_p42
+ BV BOUND  x_B20_22_p42
  BV BOUND  x_23_p42
  BV BOUND  x_24_p42
  BV BOUND  x_B25_26_p42
@@ -17326,9 +16584,7 @@ BOUNDS
  BV BOUND  x_16_p43
  BV BOUND  x_B17_18_p43
  BV BOUND  x_19_p43
- BV BOUND  x_20_p43
- BV BOUND  x_21_p43
- BV BOUND  x_22_p43
+ BV BOUND  x_B20_22_p43
  BV BOUND  x_23_p43
  BV BOUND  x_24_p43
  BV BOUND  x_B25_26_p43
@@ -17408,9 +16664,7 @@ BOUNDS
  BV BOUND  x_16_p44
  BV BOUND  x_B17_18_p44
  BV BOUND  x_19_p44
- BV BOUND  x_20_p44
- BV BOUND  x_21_p44
- BV BOUND  x_22_p44
+ BV BOUND  x_B20_22_p44
  BV BOUND  x_23_p44
  BV BOUND  x_24_p44
  BV BOUND  x_B25_26_p44
@@ -17490,9 +16744,7 @@ BOUNDS
  BV BOUND  x_16_p45
  BV BOUND  x_B17_18_p45
  BV BOUND  x_19_p45
- BV BOUND  x_20_p45
- BV BOUND  x_21_p45
- BV BOUND  x_22_p45
+ BV BOUND  x_B20_22_p45
  BV BOUND  x_23_p45
  BV BOUND  x_24_p45
  BV BOUND  x_B25_26_p45
@@ -17572,9 +16824,7 @@ BOUNDS
  BV BOUND  x_16_p46
  BV BOUND  x_B17_18_p46
  BV BOUND  x_19_p46
- BV BOUND  x_20_p46
- BV BOUND  x_21_p46
- BV BOUND  x_22_p46
+ BV BOUND  x_B20_22_p46
  BV BOUND  x_23_p46
  BV BOUND  x_24_p46
  BV BOUND  x_B25_26_p46
@@ -17654,9 +16904,7 @@ BOUNDS
  BV BOUND  x_16_p47
  BV BOUND  x_B17_18_p47
  BV BOUND  x_19_p47
- BV BOUND  x_20_p47
- BV BOUND  x_21_p47
- BV BOUND  x_22_p47
+ BV BOUND  x_B20_22_p47
  BV BOUND  x_23_p47
  BV BOUND  x_24_p47
  BV BOUND  x_B25_26_p47
@@ -17736,9 +16984,7 @@ BOUNDS
  BV BOUND  x_16_p48
  BV BOUND  x_B17_18_p48
  BV BOUND  x_19_p48
- BV BOUND  x_20_p48
- BV BOUND  x_21_p48
- BV BOUND  x_22_p48
+ BV BOUND  x_B20_22_p48
  BV BOUND  x_23_p48
  BV BOUND  x_24_p48
  BV BOUND  x_B25_26_p48
@@ -17818,9 +17064,7 @@ BOUNDS
  BV BOUND  x_16_p49
  BV BOUND  x_B17_18_p49
  BV BOUND  x_19_p49
- BV BOUND  x_20_p49
- BV BOUND  x_21_p49
- BV BOUND  x_22_p49
+ BV BOUND  x_B20_22_p49
  BV BOUND  x_23_p49
  BV BOUND  x_24_p49
  BV BOUND  x_B25_26_p49
@@ -17900,9 +17144,7 @@ BOUNDS
  BV BOUND  x_16_p50
  BV BOUND  x_B17_18_p50
  BV BOUND  x_19_p50
- BV BOUND  x_20_p50
- BV BOUND  x_21_p50
- BV BOUND  x_22_p50
+ BV BOUND  x_B20_22_p50
  BV BOUND  x_23_p50
  BV BOUND  x_24_p50
  BV BOUND  x_B25_26_p50
@@ -17982,9 +17224,7 @@ BOUNDS
  BV BOUND  x_16_p51
  BV BOUND  x_B17_18_p51
  BV BOUND  x_19_p51
- BV BOUND  x_20_p51
- BV BOUND  x_21_p51
- BV BOUND  x_22_p51
+ BV BOUND  x_B20_22_p51
  BV BOUND  x_23_p51
  BV BOUND  x_24_p51
  BV BOUND  x_B25_26_p51
@@ -18064,9 +17304,7 @@ BOUNDS
  BV BOUND  x_16_p52
  BV BOUND  x_B17_18_p52
  BV BOUND  x_19_p52
- BV BOUND  x_20_p52
- BV BOUND  x_21_p52
- BV BOUND  x_22_p52
+ BV BOUND  x_B20_22_p52
  BV BOUND  x_23_p52
  BV BOUND  x_24_p52
  BV BOUND  x_B25_26_p52
@@ -18146,9 +17384,7 @@ BOUNDS
  BV BOUND  x_16_p53
  BV BOUND  x_B17_18_p53
  BV BOUND  x_19_p53
- BV BOUND  x_20_p53
- BV BOUND  x_21_p53
- BV BOUND  x_22_p53
+ BV BOUND  x_B20_22_p53
  BV BOUND  x_23_p53
  BV BOUND  x_24_p53
  BV BOUND  x_B25_26_p53
@@ -18228,9 +17464,7 @@ BOUNDS
  BV BOUND  x_16_p54
  BV BOUND  x_B17_18_p54
  BV BOUND  x_19_p54
- BV BOUND  x_20_p54
- BV BOUND  x_21_p54
- BV BOUND  x_22_p54
+ BV BOUND  x_B20_22_p54
  BV BOUND  x_23_p54
  BV BOUND  x_24_p54
  BV BOUND  x_B25_26_p54
@@ -18310,9 +17544,7 @@ BOUNDS
  BV BOUND  x_16_p55
  BV BOUND  x_B17_18_p55
  BV BOUND  x_19_p55
- BV BOUND  x_20_p55
- BV BOUND  x_21_p55
- BV BOUND  x_22_p55
+ BV BOUND  x_B20_22_p55
  BV BOUND  x_23_p55
  BV BOUND  x_24_p55
  BV BOUND  x_B25_26_p55
@@ -18392,9 +17624,7 @@ BOUNDS
  BV BOUND  x_16_p56
  BV BOUND  x_B17_18_p56
  BV BOUND  x_19_p56
- BV BOUND  x_20_p56
- BV BOUND  x_21_p56
- BV BOUND  x_22_p56
+ BV BOUND  x_B20_22_p56
  BV BOUND  x_23_p56
  BV BOUND  x_24_p56
  BV BOUND  x_B25_26_p56
@@ -18474,9 +17704,7 @@ BOUNDS
  BV BOUND  x_16_p57
  BV BOUND  x_B17_18_p57
  BV BOUND  x_19_p57
- BV BOUND  x_20_p57
- BV BOUND  x_21_p57
- BV BOUND  x_22_p57
+ BV BOUND  x_B20_22_p57
  BV BOUND  x_23_p57
  BV BOUND  x_24_p57
  BV BOUND  x_B25_26_p57
@@ -18556,9 +17784,7 @@ BOUNDS
  BV BOUND  x_16_p58
  BV BOUND  x_B17_18_p58
  BV BOUND  x_19_p58
- BV BOUND  x_20_p58
- BV BOUND  x_21_p58
- BV BOUND  x_22_p58
+ BV BOUND  x_B20_22_p58
  BV BOUND  x_23_p58
  BV BOUND  x_24_p58
  BV BOUND  x_B25_26_p58
@@ -18638,9 +17864,7 @@ BOUNDS
  BV BOUND  x_16_p59
  BV BOUND  x_B17_18_p59
  BV BOUND  x_19_p59
- BV BOUND  x_20_p59
- BV BOUND  x_21_p59
- BV BOUND  x_22_p59
+ BV BOUND  x_B20_22_p59
  BV BOUND  x_23_p59
  BV BOUND  x_24_p59
  BV BOUND  x_B25_26_p59
@@ -18720,9 +17944,7 @@ BOUNDS
  BV BOUND  x_16_p60
  BV BOUND  x_B17_18_p60
  BV BOUND  x_19_p60
- BV BOUND  x_20_p60
- BV BOUND  x_21_p60
- BV BOUND  x_22_p60
+ BV BOUND  x_B20_22_p60
  BV BOUND  x_23_p60
  BV BOUND  x_24_p60
  BV BOUND  x_B25_26_p60
@@ -18802,9 +18024,7 @@ BOUNDS
  BV BOUND  x_16_p61
  BV BOUND  x_B17_18_p61
  BV BOUND  x_19_p61
- BV BOUND  x_20_p61
- BV BOUND  x_21_p61
- BV BOUND  x_22_p61
+ BV BOUND  x_B20_22_p61
  BV BOUND  x_23_p61
  BV BOUND  x_24_p61
  BV BOUND  x_B25_26_p61
@@ -18884,9 +18104,7 @@ BOUNDS
  BV BOUND  x_16_p62
  BV BOUND  x_B17_18_p62
  BV BOUND  x_19_p62
- BV BOUND  x_20_p62
- BV BOUND  x_21_p62
- BV BOUND  x_22_p62
+ BV BOUND  x_B20_22_p62
  BV BOUND  x_23_p62
  BV BOUND  x_24_p62
  BV BOUND  x_B25_26_p62
@@ -18966,9 +18184,7 @@ BOUNDS
  BV BOUND  x_16_p63
  BV BOUND  x_B17_18_p63
  BV BOUND  x_19_p63
- BV BOUND  x_20_p63
- BV BOUND  x_21_p63
- BV BOUND  x_22_p63
+ BV BOUND  x_B20_22_p63
  BV BOUND  x_23_p63
  BV BOUND  x_24_p63
  BV BOUND  x_B25_26_p63
@@ -19048,9 +18264,7 @@ BOUNDS
  BV BOUND  x_16_p64
  BV BOUND  x_B17_18_p64
  BV BOUND  x_19_p64
- BV BOUND  x_20_p64
- BV BOUND  x_21_p64
- BV BOUND  x_22_p64
+ BV BOUND  x_B20_22_p64
  BV BOUND  x_23_p64
  BV BOUND  x_24_p64
  BV BOUND  x_B25_26_p64
@@ -19130,9 +18344,7 @@ BOUNDS
  BV BOUND  x_16_p65
  BV BOUND  x_B17_18_p65
  BV BOUND  x_19_p65
- BV BOUND  x_20_p65
- BV BOUND  x_21_p65
- BV BOUND  x_22_p65
+ BV BOUND  x_B20_22_p65
  BV BOUND  x_23_p65
  BV BOUND  x_24_p65
  BV BOUND  x_B25_26_p65
@@ -19212,9 +18424,7 @@ BOUNDS
  BV BOUND  x_16_p66
  BV BOUND  x_B17_18_p66
  BV BOUND  x_19_p66
- BV BOUND  x_20_p66
- BV BOUND  x_21_p66
- BV BOUND  x_22_p66
+ BV BOUND  x_B20_22_p66
  BV BOUND  x_23_p66
  BV BOUND  x_24_p66
  BV BOUND  x_B25_26_p66
@@ -19294,9 +18504,7 @@ BOUNDS
  BV BOUND  x_16_p67
  BV BOUND  x_B17_18_p67
  BV BOUND  x_19_p67
- BV BOUND  x_20_p67
- BV BOUND  x_21_p67
- BV BOUND  x_22_p67
+ BV BOUND  x_B20_22_p67
  BV BOUND  x_23_p67
  BV BOUND  x_24_p67
  BV BOUND  x_B25_26_p67
@@ -19376,9 +18584,7 @@ BOUNDS
  BV BOUND  x_16_p68
  BV BOUND  x_B17_18_p68
  BV BOUND  x_19_p68
- BV BOUND  x_20_p68
- BV BOUND  x_21_p68
- BV BOUND  x_22_p68
+ BV BOUND  x_B20_22_p68
  BV BOUND  x_23_p68
  BV BOUND  x_24_p68
  BV BOUND  x_B25_26_p68
@@ -19458,9 +18664,7 @@ BOUNDS
  BV BOUND  x_16_p69
  BV BOUND  x_B17_18_p69
  BV BOUND  x_19_p69
- BV BOUND  x_20_p69
- BV BOUND  x_21_p69
- BV BOUND  x_22_p69
+ BV BOUND  x_B20_22_p69
  BV BOUND  x_23_p69
  BV BOUND  x_24_p69
  BV BOUND  x_B25_26_p69
@@ -19540,9 +18744,7 @@ BOUNDS
  BV BOUND  x_16_p70
  BV BOUND  x_B17_18_p70
  BV BOUND  x_19_p70
- BV BOUND  x_20_p70
- BV BOUND  x_21_p70
- BV BOUND  x_22_p70
+ BV BOUND  x_B20_22_p70
  BV BOUND  x_23_p70
  BV BOUND  x_24_p70
  BV BOUND  x_B25_26_p70
@@ -19622,9 +18824,7 @@ BOUNDS
  BV BOUND  x_16_p71
  BV BOUND  x_B17_18_p71
  BV BOUND  x_19_p71
- BV BOUND  x_20_p71
- BV BOUND  x_21_p71
- BV BOUND  x_22_p71
+ BV BOUND  x_B20_22_p71
  BV BOUND  x_23_p71
  BV BOUND  x_24_p71
  BV BOUND  x_B25_26_p71
@@ -19704,9 +18904,7 @@ BOUNDS
  BV BOUND  x_16_p72
  BV BOUND  x_B17_18_p72
  BV BOUND  x_19_p72
- BV BOUND  x_20_p72
- BV BOUND  x_21_p72
- BV BOUND  x_22_p72
+ BV BOUND  x_B20_22_p72
  BV BOUND  x_23_p72
  BV BOUND  x_24_p72
  BV BOUND  x_B25_26_p72
@@ -19786,9 +18984,7 @@ BOUNDS
  BV BOUND  x_16_p73
  BV BOUND  x_B17_18_p73
  BV BOUND  x_19_p73
- BV BOUND  x_20_p73
- BV BOUND  x_21_p73
- BV BOUND  x_22_p73
+ BV BOUND  x_B20_22_p73
  BV BOUND  x_23_p73
  BV BOUND  x_24_p73
  BV BOUND  x_B25_26_p73
@@ -19868,9 +19064,7 @@ BOUNDS
  BV BOUND  x_16_p74
  BV BOUND  x_B17_18_p74
  BV BOUND  x_19_p74
- BV BOUND  x_20_p74
- BV BOUND  x_21_p74
- BV BOUND  x_22_p74
+ BV BOUND  x_B20_22_p74
  BV BOUND  x_23_p74
  BV BOUND  x_24_p74
  BV BOUND  x_B25_26_p74
@@ -19950,9 +19144,7 @@ BOUNDS
  BV BOUND  x_16_p75
  BV BOUND  x_B17_18_p75
  BV BOUND  x_19_p75
- BV BOUND  x_20_p75
- BV BOUND  x_21_p75
- BV BOUND  x_22_p75
+ BV BOUND  x_B20_22_p75
  BV BOUND  x_23_p75
  BV BOUND  x_24_p75
  BV BOUND  x_B25_26_p75
@@ -20032,9 +19224,7 @@ BOUNDS
  BV BOUND  x_16_p76
  BV BOUND  x_B17_18_p76
  BV BOUND  x_19_p76
- BV BOUND  x_20_p76
- BV BOUND  x_21_p76
- BV BOUND  x_22_p76
+ BV BOUND  x_B20_22_p76
  BV BOUND  x_23_p76
  BV BOUND  x_24_p76
  BV BOUND  x_B25_26_p76
@@ -20114,9 +19304,7 @@ BOUNDS
  BV BOUND  x_16_p77
  BV BOUND  x_B17_18_p77
  BV BOUND  x_19_p77
- BV BOUND  x_20_p77
- BV BOUND  x_21_p77
- BV BOUND  x_22_p77
+ BV BOUND  x_B20_22_p77
  BV BOUND  x_23_p77
  BV BOUND  x_24_p77
  BV BOUND  x_B25_26_p77
@@ -20196,9 +19384,7 @@ BOUNDS
  BV BOUND  x_16_p78
  BV BOUND  x_B17_18_p78
  BV BOUND  x_19_p78
- BV BOUND  x_20_p78
- BV BOUND  x_21_p78
- BV BOUND  x_22_p78
+ BV BOUND  x_B20_22_p78
  BV BOUND  x_23_p78
  BV BOUND  x_24_p78
  BV BOUND  x_B25_26_p78
@@ -20278,9 +19464,7 @@ BOUNDS
  BV BOUND  x_16_p79
  BV BOUND  x_B17_18_p79
  BV BOUND  x_19_p79
- BV BOUND  x_20_p79
- BV BOUND  x_21_p79
- BV BOUND  x_22_p79
+ BV BOUND  x_B20_22_p79
  BV BOUND  x_23_p79
  BV BOUND  x_24_p79
  BV BOUND  x_B25_26_p79
@@ -20360,9 +19544,7 @@ BOUNDS
  BV BOUND  x_16_p80
  BV BOUND  x_B17_18_p80
  BV BOUND  x_19_p80
- BV BOUND  x_20_p80
- BV BOUND  x_21_p80
- BV BOUND  x_22_p80
+ BV BOUND  x_B20_22_p80
  BV BOUND  x_23_p80
  BV BOUND  x_24_p80
  BV BOUND  x_B25_26_p80
@@ -20424,170 +19606,6 @@ BOUNDS
  BV BOUND  x_88_p80
  BV BOUND  x_89_p80
  BV BOUND  x_90_p80
- BV BOUND  x_01_p81
- BV BOUND  x_02_p81
- BV BOUND  x_03_p81
- BV BOUND  x_04_p81
- BV BOUND  x_05_p81
- BV BOUND  x_06_p81
- BV BOUND  x_07_p81
- BV BOUND  x_08_p81
- BV BOUND  x_09_p81
- BV BOUND  x_10_p81
- BV BOUND  x_11_p81
- BV BOUND  x_12_p81
- BV BOUND  x_13_p81
- BV BOUND  x_14_p81
- BV BOUND  x_15_p81
- BV BOUND  x_16_p81
- BV BOUND  x_B17_18_p81
- BV BOUND  x_19_p81
- BV BOUND  x_20_p81
- BV BOUND  x_21_p81
- BV BOUND  x_22_p81
- BV BOUND  x_23_p81
- BV BOUND  x_24_p81
- BV BOUND  x_B25_26_p81
- BV BOUND  x_27_p81
- BV BOUND  x_B28_29_p81
- BV BOUND  x_30_p81
- BV BOUND  x_31_p81
- BV BOUND  x_32_p81
- BV BOUND  x_33_p81
- BV BOUND  x_34_p81
- BV BOUND  x_35_p81
- BV BOUND  x_36_p81
- BV BOUND  x_37_p81
- BV BOUND  x_38_p81
- BV BOUND  x_39_p81
- BV BOUND  x_40_p81
- BV BOUND  x_41_p81
- BV BOUND  x_B42_44_p81
- BV BOUND  x_B45_47_p81
- BV BOUND  x_48_p81
- BV BOUND  x_49_p81
- BV BOUND  x_50_p81
- BV BOUND  x_51_p81
- BV BOUND  x_52_p81
- BV BOUND  x_53_p81
- BV BOUND  x_54_p81
- BV BOUND  x_55_p81
- BV BOUND  x_56_p81
- BV BOUND  x_57_p81
- BV BOUND  x_58_p81
- BV BOUND  x_59_p81
- BV BOUND  x_60_p81
- BV BOUND  x_61_p81
- BV BOUND  x_62_p81
- BV BOUND  x_63_p81
- BV BOUND  x_64_p81
- BV BOUND  x_65_p81
- BV BOUND  x_66_p81
- BV BOUND  x_67_p81
- BV BOUND  x_68_p81
- BV BOUND  x_69_p81
- BV BOUND  x_B70_71_p81
- BV BOUND  x_72_p81
- BV BOUND  x_73_p81
- BV BOUND  x_74_p81
- BV BOUND  x_75_p81
- BV BOUND  x_76_p81
- BV BOUND  x_77_p81
- BV BOUND  x_78_p81
- BV BOUND  x_79_p81
- BV BOUND  x_80_p81
- BV BOUND  x_81_p81
- BV BOUND  x_82_p81
- BV BOUND  x_83_p81
- BV BOUND  x_84_p81
- BV BOUND  x_85_p81
- BV BOUND  x_86_p81
- BV BOUND  x_87_p81
- BV BOUND  x_88_p81
- BV BOUND  x_89_p81
- BV BOUND  x_90_p81
- BV BOUND  x_01_p82
- BV BOUND  x_02_p82
- BV BOUND  x_03_p82
- BV BOUND  x_04_p82
- BV BOUND  x_05_p82
- BV BOUND  x_06_p82
- BV BOUND  x_07_p82
- BV BOUND  x_08_p82
- BV BOUND  x_09_p82
- BV BOUND  x_10_p82
- BV BOUND  x_11_p82
- BV BOUND  x_12_p82
- BV BOUND  x_13_p82
- BV BOUND  x_14_p82
- BV BOUND  x_15_p82
- BV BOUND  x_16_p82
- BV BOUND  x_B17_18_p82
- BV BOUND  x_19_p82
- BV BOUND  x_20_p82
- BV BOUND  x_21_p82
- BV BOUND  x_22_p82
- BV BOUND  x_23_p82
- BV BOUND  x_24_p82
- BV BOUND  x_B25_26_p82
- BV BOUND  x_27_p82
- BV BOUND  x_B28_29_p82
- BV BOUND  x_30_p82
- BV BOUND  x_31_p82
- BV BOUND  x_32_p82
- BV BOUND  x_33_p82
- BV BOUND  x_34_p82
- BV BOUND  x_35_p82
- BV BOUND  x_36_p82
- BV BOUND  x_37_p82
- BV BOUND  x_38_p82
- BV BOUND  x_39_p82
- BV BOUND  x_40_p82
- BV BOUND  x_41_p82
- BV BOUND  x_B42_44_p82
- BV BOUND  x_B45_47_p82
- BV BOUND  x_48_p82
- BV BOUND  x_49_p82
- BV BOUND  x_50_p82
- BV BOUND  x_51_p82
- BV BOUND  x_52_p82
- BV BOUND  x_53_p82
- BV BOUND  x_54_p82
- BV BOUND  x_55_p82
- BV BOUND  x_56_p82
- BV BOUND  x_57_p82
- BV BOUND  x_58_p82
- BV BOUND  x_59_p82
- BV BOUND  x_60_p82
- BV BOUND  x_61_p82
- BV BOUND  x_62_p82
- BV BOUND  x_63_p82
- BV BOUND  x_64_p82
- BV BOUND  x_65_p82
- BV BOUND  x_66_p82
- BV BOUND  x_67_p82
- BV BOUND  x_68_p82
- BV BOUND  x_69_p82
- BV BOUND  x_B70_71_p82
- BV BOUND  x_72_p82
- BV BOUND  x_73_p82
- BV BOUND  x_74_p82
- BV BOUND  x_75_p82
- BV BOUND  x_76_p82
- BV BOUND  x_77_p82
- BV BOUND  x_78_p82
- BV BOUND  x_79_p82
- BV BOUND  x_80_p82
- BV BOUND  x_81_p82
- BV BOUND  x_82_p82
- BV BOUND  x_83_p82
- BV BOUND  x_84_p82
- BV BOUND  x_85_p82
- BV BOUND  x_86_p82
- BV BOUND  x_87_p82
- BV BOUND  x_88_p82
- BV BOUND  x_89_p82
- BV BOUND  x_90_p82
  FX BOUND  y_p1  1
  BV BOUND  y_p2
  BV BOUND  y_p3
@@ -20668,6 +19686,4 @@ BOUNDS
  BV BOUND  y_p78
  BV BOUND  y_p79
  BV BOUND  y_p80
- BV BOUND  y_p81
- BV BOUND  y_p82
 ENDATA
