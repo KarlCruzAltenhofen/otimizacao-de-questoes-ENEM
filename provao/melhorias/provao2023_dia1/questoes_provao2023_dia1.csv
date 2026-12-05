@@ -1,0 +1,47 @@
+﻿prova,ano,dia,caderno,id,tipo,numero,questoes,lingua,area,secao,w,linhas,linhas_texto,linhas_texto_em_figura,linhas_figura,linhas_espaco,n_imagens,n_desenhos,altura_conteudo_pt,altura_total_pt,pagina_inicial,pagina_final,coluna_inicial,n_colunas,coluna_unica,quebra_pagina,primeira_linha
+provao2023_dia1,2023,1,LC_CN,01_ING,questao,1,,ING,Linguagens e Natureza,LT,37,37.23,16,7,14.49,0.0,1,0,443.3,465.2,3,3,0,1,0,0,Leia a charge.
+provao2023_dia1,2023,1,LC_CN,T02-06,texto_base,2,,,Linguagens e Natureza,LT,41,40.63,36,0,0.0,4.63,0,0,485.7,507.6,3,3,0,2,0,0,Leia o texto para responder às questões de números
+provao2023_dia1,2023,1,LC_CN,02_ING,questao,2,,ING,Linguagens e Natureza,LT,23,23.32,18,0,0.0,5.32,0,0,269.4,291.4,3,3,1,1,0,0,"Em sua análise sobre o uso de terno (fato) e gravata, o"
+provao2023_dia1,2023,1,LC_CN,03_ING,questao,3,,ING,Linguagens e Natureza,LT,21,20.75,16,0,0.0,4.75,0,0,237.3,259.3,4,4,0,1,0,0,Na passagem do primeiro parágrafo – Sem fato que seria
+provao2023_dia1,2023,1,LC_CN,04_ING,questao,4,,ING,Linguagens e Natureza,LT,18,17.79,13,0,0.0,4.79,0,0,200.3,222.3,4,4,0,1,0,0,Na passagem do primeiro parágrafo – Exemplo desses há-
+provao2023_dia1,2023,1,LC_CN,05_ING,questao,5,,ING,Linguagens e Natureza,LT,27,26.75,22,0,0.0,4.75,0,0,312.3,334.3,4,4,1,1,0,0,A reescrita de informações textuais está em conformidade
+provao2023_dia1,2023,1,LC_CN,06,questao,6,,,Linguagens e Natureza,LT,13,13.35,8,0,0.0,5.35,0,0,144.9,166.8,4,4,1,1,0,0,A palavra do texto cuja escrita é diferente da usualmente
+provao2023_dia1,2023,1,LC_CN,07,questao,7,,,Linguagens e Natureza,LT,24,23.64,12,4,6.07,1.56,1,0,273.3,295.3,5,5,0,1,0,0,Leia a charge.
+provao2023_dia1,2023,1,LC_CN,B08-10,bloco,8,08 09 10,,Linguagens e Natureza,LT,82,82.33,66,0,0.0,16.33,0,0,1007.2,1029.2,5,5,0,2,0,0,Leia o texto para responder às questões de números
+provao2023_dia1,2023,1,LC_CN,B11-12,bloco,11,11 12,,Linguagens e Natureza,LT,72,72.18,32,20,26.55,0.0,2,0,879.9,901.9,6,6,0,2,0,0,Leia a tira para responder às questões de números
+provao2023_dia1,2023,1,LC_CN,13,questao,13,,,Linguagens e Natureza,LT,65,65.02,58,0,0.0,7.02,0,0,790.5,812.5,7,7,0,2,0,0,Leia o texto.
+provao2023_dia1,2023,1,LC_CN,T14-16,texto_base,14,,,Linguagens e Natureza,LT,40,40.15,37,0,0.0,3.15,0,0,479.7,501.7,8,8,0,1,0,0,Leia o texto para responder às questões de números
+provao2023_dia1,2023,1,LC_CN,14,questao,14,,,Linguagens e Natureza,LT,31,31.32,26,0,0.0,5.32,0,0,369.4,391.4,8,8,1,1,0,0,"No texto, a abordagem da crise ambiental no Canadá pro-"
+provao2023_dia1,2023,1,LC_CN,15,questao,15,,,Linguagens e Natureza,LT,29,29.14,22,0,0.0,7.14,0,0,342.1,364.1,9,9,0,1,0,0,Observe o trecho destacado no texto.
+provao2023_dia1,2023,1,LC_CN,16,questao,16,,,Linguagens e Natureza,LT,34,34.14,27,0,0.0,7.14,0,0,404.6,426.6,9,9,1,1,0,0,Leia o fragmento.
+provao2023_dia1,2023,1,LC_CN,17,questao,17,,,Linguagens e Natureza,LT,50,50.42,42,0,0.0,8.42,0,0,608.0,630.0,10,10,0,1,0,0,Leia o texto.
+provao2023_dia1,2023,1,LC_CN,18,questao,18,,,Linguagens e Natureza,LT,33,33.16,26,0,0.0,7.16,0,0,392.4,414.4,10,10,1,1,0,0,Leia o fragmento do conto “São Marcos”.
+provao2023_dia1,2023,1,LC_CN,19,questao,19,,,Linguagens e Natureza,LT,44,44.05,37,0,0.0,7.05,0,0,528.5,550.5,11,11,0,1,0,0,Leia o texto.
+provao2023_dia1,2023,1,LC_CN,20,questao,20,,,Linguagens e Natureza,LT,41,40.85,33,0,0.0,7.85,0,0,488.4,510.4,11,11,1,1,0,0,Leia o texto.
+provao2023_dia1,2023,1,LC_CN,B21-22,bloco,21,21 22,,Linguagens e Natureza,LT,52,52.1,37,0,0.0,15.1,0,0,629.6,651.6,12,12,0,1,0,0,Leia o trecho da música “The Logical Song” para respon-
+provao2023_dia1,2023,1,LC_CN,23,questao,23,,,Linguagens e Natureza,LT,34,33.78,11,0,15.32,7.46,1,0,400.1,422.1,12,12,1,1,0,0,Leia a charge.
+provao2023_dia1,2023,1,LC_CN,24,questao,24,,,Linguagens e Natureza,LT,42,41.72,32,0,0.0,9.72,0,0,499.3,521.2,13,13,0,1,0,0,Leia o texto para responder à questão.
+provao2023_dia1,2023,1,LC_CN,25,questao,25,,,Linguagens e Natureza,CNT,41,40.96,33,0,0.0,7.96,0,0,489.8,511.8,13,13,1,1,0,0,Considere o seguinte trecho de uma notícia:
+provao2023_dia1,2023,1,LC_CN,26,questao,26,,,Linguagens e Natureza,CNT,20,20.24,15,0,0.0,5.24,0,0,230.9,252.9,14,14,0,1,0,0,Os ácidos nucleicos constituem uma importante categoria
+provao2023_dia1,2023,1,LC_CN,27,questao,27,,,Linguagens e Natureza,CNT,33,33.21,28,0,0.0,5.21,0,0,393.0,415.0,14,14,0,1,0,0,A sistemática é a área da Biologia que teoriza sobre a
+provao2023_dia1,2023,1,LC_CN,28,questao,28,,,Linguagens e Natureza,CNT,33,32.57,26,0,0.0,6.57,0,0,385.0,407.0,14,14,1,1,0,0,Os ecossistemas terrestres que se desenvolvem em am-
+provao2023_dia1,2023,1,LC_CN,29,questao,29,,,Linguagens e Natureza,CNT,24,24.37,11,2,7.49,3.88,0,3,282.5,304.5,15,15,0,1,0,0,O cladograma a seguir relaciona filogeneticamente 4 gru-
+provao2023_dia1,2023,1,LC_CN,30,questao,30,,,Linguagens e Natureza,CNT,29,28.97,17,0,5.57,6.41,1,0,340.1,362.0,15,15,1,1,0,0,A figura a seguir ilustra a comunicação entre um vaso san-
+provao2023_dia1,2023,1,LC_CN,31,questao,31,,,Linguagens e Natureza,CNT,35,34.57,28,0,0.0,6.57,0,0,410.0,432.0,16,16,0,1,0,0,As ideias de Charles Darwin foram fundamentais para
+provao2023_dia1,2023,1,LC_CN,32,questao,32,,,Linguagens e Natureza,CNT,31,30.68,16,0,6.71,7.97,0,20,361.4,383.4,16,16,1,1,0,0,O heredograma a seguir descreve a herança de uma
+provao2023_dia1,2023,1,LC_CN,33,questao,33,,,Linguagens e Natureza,CNT,37,36.55,19,0,10.23,7.32,1,27,434.7,456.7,17,17,0,1,0,0,O ar atmosférico mantém-se em constante movimentação
+provao2023_dia1,2023,1,LC_CN,34,questao,34,,,Linguagens e Natureza,CNT,27,26.55,12,0,7.63,6.92,0,12,309.7,331.7,17,17,1,1,0,0,O sistema de corpos mostrado na figura a seguir pode ser
+provao2023_dia1,2023,1,LC_CN,35,questao,35,,,Linguagens e Natureza,CNT,35,34.84,18,0,9.87,6.97,1,44,413.3,435.3,18,18,0,1,0,0,"Em um parque de diversões, um carrinho e seus ocupan-"
+provao2023_dia1,2023,1,LC_CN,36,questao,36,,,Linguagens e Natureza,CNT,26,26.36,21,0,0.0,5.36,0,0,307.4,329.3,18,18,1,1,0,0,"Ao cozinhar frango para ser desfiado, um chefe de cozi-"
+provao2023_dia1,2023,1,LC_CN,37,questao,37,,,Linguagens e Natureza,CNT,23,23.32,18,0,0.0,5.32,0,0,269.4,291.4,19,19,0,1,0,0,Um objeto real é posicionado à frente de uma lente esfé-
+provao2023_dia1,2023,1,LC_CN,38,questao,38,,,Linguagens e Natureza,CNT,52,52.1,8,5,36.31,2.79,0,14,651.0,673.0,19,19,1,1,0,0,"Nos dois extremos de uma corda esticada, são gerados, ao"
+provao2023_dia1,2023,1,LC_CN,39,questao,39,,,Linguagens e Natureza,CNT,30,29.86,12,0,10.99,6.87,1,31,351.1,373.1,20,20,0,1,0,0,"No circuito da figura a seguir, que foi construído com ele-"
+provao2023_dia1,2023,1,LC_CN,40,questao,40,,,Linguagens e Natureza,CNT,22,22.36,17,0,0.0,5.36,0,0,257.4,279.3,20,20,1,1,0,0,"Por questão de tempo e comodidade, uma pessoa optou"
+provao2023_dia1,2023,1,LC_CN,41,questao,41,,,Linguagens e Natureza,CNT,43,42.7,19,5,16.4,2.3,1,0,511.5,533.5,21,21,0,1,0,0,O óleo essencial de rosas é uma mistura que contém dois
+provao2023_dia1,2023,1,LC_CN,42,questao,42,,,Linguagens e Natureza,CNT,49,49.18,30,1,9.15,9.03,1,2,592.5,614.5,21,21,1,1,0,0,A beterraba é um vegetal nutritivo que apresenta um
+provao2023_dia1,2023,1,LC_CN,43,questao,43,,,Linguagens e Natureza,CNT,40,40.27,30,0,0.0,10.27,0,0,481.2,503.2,22,22,0,1,0,0,"Para responder à questão, considere o texto a seguir."
+provao2023_dia1,2023,1,LC_CN,44,questao,44,,,Linguagens e Natureza,CNT,48,48.46,31,6,9.8,1.65,0,11,583.5,605.5,22,22,1,1,0,0,"Em um experimento, foram adicionadas em um reator"
+provao2023_dia1,2023,1,LC_CN,45,questao,45,,,Linguagens e Natureza,CNT,32,32.07,16,7,7.59,1.48,0,10,378.8,400.8,23,23,0,1,0,0,O hipoclorito de sódio (NaClO) é um potente agente
+provao2023_dia1,2023,1,LC_CN,46,questao,46,,,Linguagens e Natureza,CNT,43,43.36,22,15,13.67,0.0,0,11,519.8,541.8,23,23,1,1,0,0,A Aflatoxina B1 (AFB1) é uma toxina produzida por fungos
+provao2023_dia1,2023,1,LC_CN,47,questao,47,,,Linguagens e Natureza,CNT,48,48.31,26,9,10.36,2.95,0,11,581.7,603.7,24,24,0,1,0,0,Smog fotoquímico é o nome dado para a poluição de
+provao2023_dia1,2023,1,LC_CN,48,questao,48,,,Linguagens e Natureza,CNT,37,37.5,19,2,8.27,8.23,0,41,446.6,468.6,24,24,1,1,0,0,"Leia o texto a seguir, a respeito da toxicidade do arsênio:"

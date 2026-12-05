@@ -1,0 +1,32 @@
+# Solution for model enem2023_dia1_ING_m5
+# Objective value = 2
+x_01_ING_p1 1
+x_02_ING_p1 1
+x_03_ING_p1 1
+x_04_ING_p1 0
+x_05_ING_p1 0
+x_01_ING_p2 0
+x_02_ING_p2 0
+x_03_ING_p2 0
+x_04_ING_p2 1
+x_05_ING_p2 1
+x_01_ING_p3 0
+x_02_ING_p3 0
+x_03_ING_p3 0
+x_04_ING_p3 0
+x_05_ING_p3 0
+x_01_ING_p4 0
+x_02_ING_p4 0
+x_03_ING_p4 0
+x_04_ING_p4 0
+x_05_ING_p4 0
+x_01_ING_p5 0
+x_02_ING_p5 0
+x_03_ING_p5 0
+x_04_ING_p5 0
+x_05_ING_p5 0
+y_p1 1
+y_p2 1
+y_p3 0
+y_p4 0
+y_p5 0

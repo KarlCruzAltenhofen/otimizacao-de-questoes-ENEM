@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# modelos sinteticos sao gerados por scripts/gera_modelo.py (o de n=1000 tem 88 MB)
+sintetico/modelos/
+
+# clone antigo do repositorio do GitHub, com .git proprio
+otimizacao de questoes ENEM/
+
+# apresentacao e especificacao do trabalho ficam fora do repositorio
+docs/Prog Mat.pdf
+docs/Projeto_PM_BCC_2026.pdf

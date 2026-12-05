@@ -1,0 +1,6 @@
+﻿prova,secao,n_itens,L,titulo_linhas,soma_w,w_min,w_max,lim_inferior,ffd,paginas_enem,comeca_em_pagina_nova
+n10_s1,GERAL,10,120,0,340,20,54,3,4,4,1
+n30_s1,GERAL,30,120,0,1332,20,115,12,12,12,1
+n100_s1,GERAL,100,120,0,3781,16,94,32,33,33,1
+n300_s1,GERAL,300,120,0,11436,12,119,96,97,97,1
+n1000_s1,GERAL,1000,120,0,36768,12,119,307,314,314,1

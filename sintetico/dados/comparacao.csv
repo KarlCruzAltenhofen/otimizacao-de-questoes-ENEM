@@ -1,0 +1,6 @@
+﻿instancia,n,L,lim_inferior,ffd,scip_paginas,scip_limitante,scip_status,scip_tempo_s,gurobi_paginas,gurobi_limitante,gurobi_status,gurobi_tempo_s,gurobi_nos,FFD_paginas,FFD_limitante,FFD_status,FFD_tempo_s,BFD_paginas,BFD_limitante,BFD_status,BFD_tempo_s
+n10_s1,10,120,3,4,3,3.0,optimal,0.002,3,3.0,optimal,0.004,1,4,,heuristica,9e-06,4,,heuristica,9e-06
+n30_s1,30,120,12,12,12,12.0,optimal,0.298,12,12.0,optimal,0.009,1,12,,heuristica,1.8e-05,12,,heuristica,3.8e-05
+n100_s1,100,120,32,33,32,32.0,optimal,139.4,32,32.0,optimal,0.106,1,33,,heuristica,8e-05,33,,heuristica,0.000319
+n300_s1,300,120,96,97,99,95.475,timelimit,299.9,96,96.0,optimal,4.8,1,97,,heuristica,0.000396,97,,heuristica,0.002552
+n1000_s1,1000,120,307,314,323,1.0,timelimit,302.9,308,307.0,timelimit,301.3,55,314,,heuristica,0.003836,314,,heuristica,0.031018

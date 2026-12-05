@@ -1,0 +1,32 @@
+# Solution for model enem2021_dia1_ESP_m5
+# Objective value = 2
+x_01_ESP_p1 1
+x_02_ESP_p1 1
+x_03_ESP_p1 0
+x_04_ESP_p1 1
+x_05_ESP_p1 0
+x_01_ESP_p2 0
+x_02_ESP_p2 0
+x_03_ESP_p2 0
+x_04_ESP_p2 0
+x_05_ESP_p2 0
+x_01_ESP_p3 0
+x_02_ESP_p3 0
+x_03_ESP_p3 0
+x_04_ESP_p3 0
+x_05_ESP_p3 0
+x_01_ESP_p4 0
+x_02_ESP_p4 0
+x_03_ESP_p4 0
+x_04_ESP_p4 0
+x_05_ESP_p4 0
+x_01_ESP_p5 0
+x_02_ESP_p5 0
+x_03_ESP_p5 1
+x_04_ESP_p5 0
+x_05_ESP_p5 1
+y_p1 1
+y_p2 0
+y_p3 0
+y_p4 0
+y_p5 1
